@@ -1,3 +1,50 @@
+## v0.14.4 — 2026-11-29
+
+> 本版由三个同为 v0.14.4 的更新包合并而成，分别来自三段聊天：2026-11-14 至 11-21、2026-11-21、2026-11-22 至 11-29。三包在同一基线（v0.14.3，`e33084a`）上分别生成，应用时统一对比、去重，编号按聊天时间顺序动态分配。
+
+### Added
+- `handbook/01-Grammar.md` 新增 4 条：[G-055 ～の代わりに](handbook/01-Grammar.md#G-055)、[G-056 ～てしまう](handbook/01-Grammar.md#G-056)、[G-057 AというB](handbook/01-Grammar.md#G-057)、[G-058 名词＋的（～的な）](handbook/01-Grammar.md#G-058)
+- `handbook/03-Particles.md` 新增 [P-013 句末助词 ね／な／よ](handbook/03-Particles.md#P-013)
+- `handbook/04-Expressions.md` 新增 6 条：[E-023 なんで／どうして／なぜ](handbook/04-Expressions.md#E-023)、[E-024 何とかなる／何とかする](handbook/04-Expressions.md#E-024)、[E-025 ～ですよね／～じゃないですよね](handbook/04-Expressions.md#E-025)、[E-026 ああ、～でしたか／～だったんですね](handbook/04-Expressions.md#E-026)、[E-027 失礼します／お先に失礼します](handbook/04-Expressions.md#E-027)、[E-028 今度／また今度](handbook/04-Expressions.md#E-028)
+- `handbook/05-Vocabulary.md` 新增 31 条词汇：名词 `黒豆`、`砂糖`、`塩`、`隣`、`僕`、`お土産`、`冷蔵庫`、`上`（[W-N203](handbook/05-Vocabulary.md#W-N203) – [W-N210](handbook/05-Vocabulary.md#W-N210)）；动词 `連れる`、`空ける`、`着く`、`描く`、`増える`、`増やす`、`変わる`、`過ごす`、`降ろす`、`乗る`、`乗せる`、`開ける`、`結婚する`、`会う`（[W-V081](handbook/05-Vocabulary.md#W-V081) – [W-V094](handbook/05-Vocabulary.md#W-V094)）；い形容词 `白い`、`かわいい`（[W-I044](handbook/05-Vocabulary.md#W-I044)、[W-I045](handbook/05-Vocabulary.md#W-I045)）；な形容词 `素敵`、`好き`、`大好き`、`大丈夫`（[W-NA027](handbook/05-Vocabulary.md#W-NA027) – [W-NA030](handbook/05-Vocabulary.md#W-NA030)）；副词 `もうすぐ`、`もちろん`、`たくさん`（[W-ADV036](handbook/05-Vocabulary.md#W-ADV036) – [W-ADV038](handbook/05-Vocabulary.md#W-ADV038)）
+- `handbook/05-Vocabulary.md` 附录新增「10. 次数（～回）」「11. 人数（～人）」（不编号、不进题库）
+- `handbook/07-Reviews.md` 给 [R-003 自动词与他动词](handbook/07-Reviews.md#R-003) 补充 `増える／増やす`、`乗る／乗せる`、`開く／開ける` 三组对比和第 9–14 题
+
+### Changed
+- [G-015 普通形＋と思う](handbook/01-Grammar.md#G-015) 补充 `～たい＋と思う`、意向形＋と思う 的接续、两条例句和「注意事项」（`～たいです` 与 `～たいと思います` 的语气差别；名词用 `だ`、不加 `な`）
+- [G-017 引用助词「と」＋言う](handbook/01-Grammar.md#G-017) 补充 `～と言いました` 与 `～と言っていました` 的区别（后者多用于转述），以及引用中名词、な形容词要补「だ」，新增一条例句
+- [G-029 ～ておく](handbook/01-Grammar.md#G-029) 补充口语请求例句「空けといてください」和「～どく」缩略
+- [G-030 ～ので](handbook/01-Grammar.md#G-030) 补充名词例句和「名词／な形容词用 `なので`，不能用 `だので`」的说明，与 `～から` 对比
+- [G-047 AをBにする／AがBになる](handbook/01-Grammar.md#G-047) 补充时间词做 `なる` 主语的例句（`今日は長いドライブになります`）
+- [G-049 ～と（必然条件）](handbook/01-Grammar.md#G-049) 补充「一人だと寂しい」例句
+- [P-004 と](handbook/03-Particles.md#P-004) 补充“一起做的对象／相互动作的对象”和「会う：に 还是 と」
+- [P-006 に](handbook/03-Particles.md#P-006) 补充三处：`会う` 的对象（指向 P-004）、乘坐的交通工具（`タクシーに乗る`，下车用 `を`）、「作为／用于」（`お土産に人形を買う`）
+- [P-012 だけ](handbook/03-Particles.md#P-012) 的 Related 修正：此前写作 `[P-004 も]` 且链接到 P-004（と），改为 [P-009 も](handbook/03-Particles.md#P-009)（既有错误）
+- [E-007 もう一回](handbook/04-Expressions.md#E-007) 补充「もう＋数量词」（もう一つ）
+- [W-V070 降りる](handbook/05-Vocabulary.md#W-V070) 补充「下车的地点用『で』」，链接他动词 [W-V089 降ろす](handbook/05-Vocabulary.md#W-V089)
+- [W-N165 北](handbook/05-Vocabulary.md#W-N165) 补充 `北側`、`北の方`、`北部` 和 `北へ／北に行く`；[W-N190 通り](handbook/05-Vocabulary.md#W-N190) 补充「その通りです」；[W-NA021 大切](handbook/05-Vocabulary.md#W-NA021) 补充与「重要」的区别；[W-I021 寂しい](handbook/05-Vocabulary.md#W-I021) 补充说他人时用「寂しそう／寂しがる」
+- [R-003](handbook/07-Reviews.md#R-003) 的同音辨析说明把「開ける」「空ける」改为指向新增词条的链接
+
+### Validation
+- 基线版本：v0.14.3（`e33084a`）；三个包的 BASE／锚点文本均与仓库逐字一致，各恰好出现一次
+- 三包互查去重：三包新增条目没有重复的词头或语法点。有交叉的地方合并处理，没有重复写定义：
+  - `会う` 的 に／と：主说明在 [P-004](handbook/03-Particles.md#P-004)，[W-V094 会う](handbook/05-Vocabulary.md#W-V094)、[W-V093 結婚する](handbook/05-Vocabulary.md#W-V093) 和 [P-006](handbook/03-Particles.md#P-006) 只做交叉引用
+  - `よね`：[P-013](handbook/03-Particles.md#P-013) 表格里只列一行概括，详细用法在 [E-025](handbook/04-Expressions.md#E-025)，两条互相链接；[E-024](handbook/04-Expressions.md#E-024) 链接 [W-NA030 大丈夫](handbook/05-Vocabulary.md#W-NA030)
+  - `開ける`／`空ける`（两个包分别新增）：两条互相链接，R-003 的同音说明也改为链接
+  - `P-006` 和 `R-003` 被两个包同时修改：合并后按顺序插入，R-003 题号统一重排为 9–14
+- 再次检索仓库确认，所有新增词头和语法点此前均无独立条目（`もうすぐ`、`お土産`、`大丈夫`、`黒豆`、`着く` 等只在别的条目的例句或搭配里出现）
+- 按 GUIDE 排除的普通英语外来词：`ドライブ`、`タクシー`、`チーズ`、`ケーキ`、`エレガント`、`チケット`、`レストラン`、`コース料理`；Duolingo 角色名不收
+- GUIDE §8.1 自检：新增 14 个动词都是规则动词（一段：`連れる`、`空ける`、`増える`、`乗せる`、`開ける`；五段：`着く`、`描く`、`増やす`、`変わる`、`過ごす`、`降ろす`、`乗る`、`会う`；サ变：`結婚する`），无需登记进 V-009。`乗る` 的类型栏刻意不写「自动词」，以免生成器跳过正常的可能形 `乗れる`
+- 按 §14.1 计为**修订号**：本批是内容新增与既有条目补充，使用方式不变
+
+### Notes
+- `check_id_pattern.py` 通过：639 个条目 ID 全部合法
+- `load_item_bank()`：应用前 597 条，应用后 639 条，原有条目一个不少，新增 42 条可驱动条目
+- 连续生成 60 天（2026-12-01 至 2027-01-29）做生成回归，0 失败；新增条目已出现在生成的题目里，新动词的活用答案（`乗せられる`、`降ろせる`、`描いて`、`会える` 等）核对无误；测试写入的 `docs/data/` 已还原，未带入本次提交
+- 锚点 551 个、无重复；Index 与锚点一一对应；交叉引用无死链；词汇表列数（名词/形容词/副词 7 竖线，动词 8 竖线）全部正确
+- 待确认（不影响本次应用）：[E-024 何とかなる](handbook/04-Expressions.md#E-024) 的原句输入有误（`何とがありますよ`），条目按所选答案 `何とかなりますよ` 编写；[W-V084 描く](handbook/05-Vocabulary.md#W-V084) 的原句写成了「書きました」，条目记录的是 `描く` 和 書く／描く 的区别；最后一张截图里被挡住的 `出来事`、`順番`、`並べる` 本批没有收录
+- 本批不是结构性改动，未安排第二个 AI 复核
+
 ## v0.14.3 — 2026-11-14
 
 ### Added
