@@ -292,3 +292,36 @@ input[type="text"]:focus { outline: 2px solid var(--accent); outline-offset: 1px
 .btn.more:hover {
   filter: brightness(1.08);
 }
+
+/* 词块排序 — tap a tile to use it, tap it again to put it back. */
+.assembly { margin-top: 0.75rem; }
+.assembly-answer {
+  min-height: 3rem;
+  padding: 0.4rem;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  background: var(--bg);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-content: flex-start;
+}
+.assembly-pool {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.6rem;
+}
+.tile {
+  font: inherit;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--text);
+  cursor: pointer;
+  line-height: 1.5;
+}
+.tile:hover:not(:disabled) { border-color: var(--accent); }
+.assembly-answer .tile { border-color: var(--accent); }
+.tile:disabled { cursor: default; opacity: 0.75; }
