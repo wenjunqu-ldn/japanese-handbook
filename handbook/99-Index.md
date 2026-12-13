@@ -85,6 +85,7 @@
 - [P-011 へ＋の → への](03-Particles.md#P-011)
 - [P-012 だけ](03-Particles.md#P-012)
 - [P-013 句末助词 ね／な／よ](03-Particles.md#P-013)
+- [P-014 かな](03-Particles.md#P-014)
 
 ## Expressions
 - [E-001 ～ましょうか](04-Expressions.md#E-001)
@@ -115,6 +116,7 @@
 - [E-026 ああ、～でしたか／～だったんですね](04-Expressions.md#E-026)
 - [E-027 失礼します／お先に失礼します](04-Expressions.md#E-027)
 - [E-028 今度／また今度](04-Expressions.md#E-028)
+- [E-029 それはちょっと……](04-Expressions.md#E-029)
 
 ## Vocabulary
 
@@ -329,6 +331,14 @@
 - [W-N208 お土産](05-Vocabulary.md#W-N208)
 - [W-N209 冷蔵庫](05-Vocabulary.md#W-N209)
 - [W-N210 上](05-Vocabulary.md#W-N210)
+- [W-N211 始まり](05-Vocabulary.md#W-N211)
+- [W-N212 始め](05-Vocabulary.md#W-N212)
+- [W-N213 初め](05-Vocabulary.md#W-N213)
+- [W-N214 午前](05-Vocabulary.md#W-N214)
+- [W-N215 午後](05-Vocabulary.md#W-N215)
+- [W-N216 体操](05-Vocabulary.md#W-N216)
+- [W-N217 貯金](05-Vocabulary.md#W-N217)
+- [W-N218 預金](05-Vocabulary.md#W-N218)
 - [W-V001 進む](05-Vocabulary.md#W-V001)
 - [W-V002 送る](05-Vocabulary.md#W-V002)
 - [W-V003 入れる](05-Vocabulary.md#W-V003)
@@ -423,6 +433,15 @@
 - [W-V092 開ける](05-Vocabulary.md#W-V092)
 - [W-V093 結婚する](05-Vocabulary.md#W-V093)
 - [W-V094 会う](05-Vocabulary.md#W-V094)
+- [W-V095 預ける](05-Vocabulary.md#W-V095)
+- [W-V096 預かる](05-Vocabulary.md#W-V096)
+- [W-V097 貯める](05-Vocabulary.md#W-V097)
+- [W-V098 合う](05-Vocabulary.md#W-V098)
+- [W-V099 合わせる](05-Vocabulary.md#W-V099)
+- [W-V100 作る](05-Vocabulary.md#W-V100)
+- [W-V101 呼ぶ](05-Vocabulary.md#W-V101)
+- [W-V102 取る](05-Vocabulary.md#W-V102)
+- [W-V103 変える](05-Vocabulary.md#W-V103)
 - [W-I001 気持ち悪い](05-Vocabulary.md#W-I001)
 - [W-I002 ひどい](05-Vocabulary.md#W-I002)
 - [W-I003 怖い](05-Vocabulary.md#W-I003)
@@ -536,6 +555,9 @@
 - [W-ADV036 もうすぐ](05-Vocabulary.md#W-ADV036)
 - [W-ADV037 もちろん](05-Vocabulary.md#W-ADV037)
 - [W-ADV038 たくさん](05-Vocabulary.md#W-ADV038)
+- [W-ADV039 まだ](05-Vocabulary.md#W-ADV039)
+- [W-ADV040 ちょっと](05-Vocabulary.md#W-ADV040)
+- [W-ADV041 すぐ](05-Vocabulary.md#W-ADV041)
 - [W-CON001 そして](05-Vocabulary.md#W-CON001)
 
 ## Common Mistakes
