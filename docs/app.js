@@ -6,6 +6,7 @@ const TYPE_LABEL = {
   translation: "翻译题",
   correction: "改错题",
   conjugation: "变形题",
+  assembly: "排序题",
 };
 
 const el = {
@@ -92,6 +93,21 @@ function renderExercise(ex, isReview) {
           </label>`
           )
           .join("")}
+      </div>`;
+  } else if (ex.type === "assembly") {
+    // Tiles rather than a text box: the hard half of a translation is recalling
+    // the words, and that half is handed over here. Order, particles and verb
+    // form still have to be chosen — the spare tiles are there so they do.
+    body = `
+      <p class="prompt">${escapeHtml(ex.prompt)}</p>
+      <p class="sentence">${escapeHtml(ex.sentence_zh)}</p>
+      <div class="assembly" data-n="${ex.n}">
+        <div class="assembly-answer" aria-label="你的句子"></div>
+        <div class="assembly-pool">
+          ${(ex.tiles || [])
+            .map((tile) => `<button type="button" class="tile">${escapeHtml(tile)}</button>`)
+            .join("")}
+        </div>
       </div>`;
   } else if (ex.type === "fill_blank") {
     body = `
@@ -241,6 +257,10 @@ function renderDay(day) {
 /* ---------- grading ---------- */
 
 function readAnswer(ex) {
+  if (ex.type === "assembly") {
+    const row = el.quiz.querySelector(`.assembly[data-n="${ex.n}"] .assembly-answer`);
+    return row ? [...row.querySelectorAll(".tile")].map((b) => b.textContent).join("") : "";
+  }
   if (ex.type === "mcq") {
     const checked = el.quiz.querySelector(`input[name="q${ex.n}"]:checked`);
     return checked ? checked.value : "";
@@ -280,6 +300,8 @@ function showFeedback(ex, given, correct) {
   card.classList.add(correct ? "correct" : "wrong");
 
   card.querySelectorAll("input").forEach((i) => (i.disabled = true));
+  // Tiles are buttons, so the input sweep above does not reach them.
+  card.querySelectorAll(".tile").forEach((b) => (b.disabled = true));
 
   if (ex.type === "mcq") {
     card.querySelectorAll(".option").forEach((opt) => {
@@ -515,6 +537,23 @@ function dropDayState(date) {
 }
 
 function restoreAnswer(ex, given) {
+  if (ex.type === "assembly") {
+    // Replay the taps: take tiles off the pool in whatever order rebuilds the
+    // saved sentence. Same walk the generator's quality check uses.
+    const box = el.quiz.querySelector(`.assembly[data-n="${ex.n}"]`);
+    if (!box) return;
+    const answer = box.querySelector(".assembly-answer");
+    let rest = given || "";
+    while (rest) {
+      const tile = [...box.querySelectorAll(".assembly-pool .tile")].find((b) =>
+        rest.startsWith(b.textContent)
+      );
+      if (!tile) break;
+      rest = rest.slice(tile.textContent.length);
+      answer.appendChild(tile);
+    }
+    return;
+  }
   if (ex.type === "mcq") {
     el.quiz.querySelectorAll(`input[name="q${ex.n}"]`).forEach((input) => {
       if (input.value === given) input.checked = true;
@@ -764,6 +803,18 @@ el.submit.addEventListener("click", (e) => {
 });
 
 el.quiz.addEventListener("submit", (e) => e.preventDefault());
+
+// Tap a tile to use it, tap it again to put it back. Appending rather than
+// inserting keeps the order the taps imply, which is what the question asks for.
+el.quiz.addEventListener("click", (e) => {
+  const tile = e.target.closest(".tile");
+  if (!tile || tile.disabled) return;
+  e.preventDefault();
+  const box = tile.closest(".assembly");
+  if (!box) return;
+  const inAnswer = tile.parentElement.classList.contains("assembly-answer");
+  box.querySelector(inAnswer ? ".assembly-pool" : ".assembly-answer").appendChild(tile);
+});
 
 // "my answer was actually fine" toggle on free-text questions
 el.quiz.addEventListener("change", (e) => {
