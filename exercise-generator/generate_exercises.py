@@ -44,6 +44,19 @@ WEAK_RECENT_PENALTY = 0.8  # much milder damping for items still being got wrong
 RECENT_WINDOW = 10
 REVIEW_SLOTS = 2           # reserved slots per day for items not yet mastered
 MASTERY_THRESHOLD = 0.75   # at or above this an item counts as mastered
+
+# Writing a whole sentence from nothing is the hardest thing the app asks, and
+# the records show it: translation ran at 30% correct and correction at 50%,
+# while every recognition format sat above 70%. More than half the daily five
+# were asking for it, which is what made a day feel unfinishable. These two
+# settings hold it to one question a day, and only on knowledge already shown
+# to be solid.
+PRODUCTION_FORMATS = {"translation", "verb_translation", "correction", "personal_correction"}
+PRODUCTION_CAP = 1          # whole-sentence questions per block
+# Deliberately below MASTERY_THRESHOLD: "you have mostly got this, now produce
+# it" is the point at which writing the sentence teaches something. Waiting for
+# full mastery left 18 days in 30 with no production question at all.
+PRODUCTION_MASTERY = 0.5
 SPACED_DAYS = 14           # a mastered item becomes eligible again after this long
 
 
@@ -672,6 +685,310 @@ def make_translation(item: dict, rng: random.Random, avoid: set[str] | None = No
     }
 
 
+# --- 词块排序 ---------------------------------------------------------------
+# Give the Chinese and the Japanese sentence cut into tiles; the learner puts
+# them in order. Translation asks for recall *and* composition at once, which is
+# why it sat at 30% correct while every recognition format sat above 70%. This
+# keeps the composition half — order, particles, verb form — and hands over the
+# recall half. Distractor tiles stop it collapsing into "drag everything in".
+
+# A kanji run with its furigana reads as one token, so a cut never lands inside
+# 「参加者（さんかしゃ）」.
+ASSEMBLY_TOKEN_RE = re.compile(r"[一-鿿々]+（[ぁ-んァ-ヶー]+）|.")
+# Cutting after these marks the end of a 文節. の is left out on purpose: it
+# binds two nouns into one phrase （雪の上で）, so cutting there splits a unit the
+# learner should move as one.
+ASSEMBLY_CUT = ("は", "が", "を", "に", "で", "と", "も", "へ")
+ASSEMBLY_MIN_CHUNKS = 2
+ASSEMBLY_MAX_CHUNKS = 7
+
+
+def _is_content_token(token: str) -> bool:
+    """True when a token can end a word, so a particle after it really is one."""
+    return bool(KANJI_RE.match(token)) or bool(re.match(r"[ァ-ヶー]", token))
+
+
+def chunk_sentence(sentence: str) -> list[str]:
+    """Cut a sentence into tiles at 文節 boundaries, furigana kept intact."""
+    tokens = ASSEMBLY_TOKEN_RE.findall(sentence)
+    chunks: list[str] = []
+    current = ""
+    for i, token in enumerate(tokens):
+        current += token
+        tail = tokens[i + 1] if i + 1 < len(tokens) else ""
+        previous = tokens[i - 1] if i else ""
+        # Cut after the *last* particle of a run, never inside one: cutting
+        # 「図書館では」 at で stranded は at the head of the next tile.
+        cut = token == "、" or (
+            token in ASSEMBLY_CUT
+            and tail
+            and tail not in ASSEMBLY_CUT
+            and (_is_content_token(previous) or previous in ASSEMBLY_CUT)
+        )
+        if cut and current.strip():
+            chunks.append(current)
+            current = ""
+    if current:
+        chunks.append(current)
+    # A tile that is only a particle means the cut landed badly; glue it back on.
+    merged: list[str] = []
+    for chunk in chunks:
+        if merged and len(strip_furigana(chunk)) <= 1:
+            merged[-1] += chunk
+        else:
+            merged.append(chunk)
+    return merged
+
+
+def _form_map(item: dict) -> dict[str, str]:
+    """Surface forms this verb appears in, keyed by kind.
+
+    Keyed, not ordered: a tile holds a conjugated verb （`始（はじ）まりました。`）,
+    so swapping one means matching on its ます stem or its て／た form. Matching
+    two verbs' form lists by position instead produced `始めてました` — the ます
+    stem of one against the て形 of the other.
+    """
+    forms = {}
+    masu = derive_form(item, "masu")
+    if masu.endswith("ます"):
+        forms["masu_stem"] = masu[:-2]
+    for key in ("te", "ta", "nai", "potential"):
+        form = derive_form(item, key)
+        if form:
+            forms[key] = form
+    forms["dictionary"] = item["term"]
+    return {k: v for k, v in forms.items() if v}
+
+
+def _furigana_form(item: dict, form: str) -> str:
+    """A derived form written the way the handbook writes it, reading included.
+
+    Derived forms come out bare （`始めます`）. Left bare they also give the answer
+    away: every correct tile carries furigana, so the ones without it are
+    obviously the spares.
+    """
+    reading, term = item.get("reading") or "", item.get("term") or ""
+    kanji_len = 0
+    while kanji_len < len(term) and KANJI_RE.match(term[kanji_len]):
+        kanji_len += 1
+    okurigana = len(term) - kanji_len
+    if not kanji_len or okurigana >= len(reading) or not form.startswith(term[:kanji_len]):
+        return form
+    head_reading = reading[: len(reading) - okurigana]
+    return f"{term[:kanji_len]}（{head_reading}）{form[kanji_len:]}"
+
+
+def _transitivity_partner(item: dict, bank: list[dict]) -> dict | None:
+    """The 自动词／他动词 twin of a verb, when the handbook records both.
+
+    Derived from the columns the handbook already fills in — shared kanji stem,
+    one marked 自动词 and the other 他动词 — rather than from a list kept here.
+    `始まる／始める` is the pair behind the mistake this whole format exists to
+    make answerable.
+    """
+    pos = item.get("pos") or ""
+    if not KANJI_RE.match(item.get("term", "")) or not ("自动词" in pos or "他动词" in pos):
+        return None
+    stem = re.match(r"[一-鿿々]+", item["term"]).group(0)
+    for other in bank:
+        other_pos = other.get("pos") or ""
+        if other["id"] == item["id"] or other.get("category") != "vocab":
+            continue
+        if not other.get("term", "").startswith(stem) or other["term"] == item["term"]:
+            continue
+        if ("自动词" in pos) != ("自动词" in other_pos) and (
+            "自动词" in other_pos or "他动词" in other_pos
+        ):
+            return other
+    return None
+
+
+def _swap_verb(chunk: str, item: dict, other: dict) -> str:
+    """Same tile with the twin verb in the same inflection, furigana and all."""
+    plain = strip_furigana(chunk)
+    mine, theirs = _form_map(item), _form_map(other)
+    for kind, prefix in sorted(mine.items(), key=lambda kv: -len(kv[1])):
+        if prefix and plain.startswith(prefix) and kind in theirs:
+            return _furigana_form(other, theirs[kind]) + plain[len(prefix):]
+    return ""
+
+
+def _swap_particle(chunk: str, particles: list[str], rng: random.Random) -> str:
+    """Same phrase, a different particle on the end.
+
+    The replacement is simply another particle the handbook records — the
+    generator does not carry a list of which particles are confusable with
+    which, because that would be Japanese knowledge living outside `handbook/`
+    (PROJECT_SPEC §3). Picking among recorded particles is enough to force the
+    choice to be made rather than handed over.
+    """
+    plain = strip_furigana(chunk)
+    if not plain or plain[-1] not in ASSEMBLY_CUT:
+        return ""
+    options = [p for p in particles if p != plain[-1] and p in ASSEMBLY_CUT]
+    if not options:
+        return ""
+    return chunk[: chunk.rfind(plain[-1])] + rng.choice(options)
+
+
+def assembly_distractors(
+    item: dict, sentence: str, chunks: list[str], bank: list[dict],
+    rng: random.Random, confusion, want: int,
+) -> list[str]:
+    """Wrong tiles that are wrong for a reason worth learning.
+
+    In priority order: a word the handbook itself flags as confusable with this
+    one （自他动词对, 同音异字）, then another form of the same verb, then the
+    same phrase carrying a different particle.
+    """
+    taken = set(chunks)
+    out: list[str] = []
+
+    def offer(candidate: str) -> None:
+        if candidate and candidate not in taken and len(out) < want:
+            taken.add(candidate)
+            out.append(candidate)
+
+    by_id = {i["id"]: i for i in bank}
+    # 1. swap the headword for one the handbook pairs it with
+    for other_id in sorted(confusion.get(item["id"], set())):
+        other = by_id.get(other_id)
+        if not other or not other.get("term"):
+            continue
+        for chunk in chunks:
+            if item["term"] in strip_furigana(chunk):
+                offer(strip_furigana(chunk).replace(item["term"], other["term"], 1))
+
+    # 2. the 自他 twin, in the same inflection — 始まりました／始めました
+    partner = _transitivity_partner(item, bank)
+    if partner:
+        for chunk in chunks:
+            offer(_swap_verb(chunk, item, partner))
+
+    # 3. another form of the same verb, so the form has to be chosen too.
+    # Only ます形 and ない形: た形 differs from a ました ending in politeness
+    # alone, which would make the distractor an equally correct answer.
+    if item.get("pos") and any(
+        item["pos"].startswith(k) for k in ("五段", "一段", "サ变", "カ变")
+    ):
+        forms = _form_map(item)
+        for chunk in chunks:
+            plain = strip_furigana(chunk)
+            if not any(plain.startswith(p) for p in forms.values()):
+                continue
+            for key in ("masu", "nai"):
+                form = derive_form(item, key)
+                if form and form != plain.rstrip("。"):
+                    offer(_furigana_form(item, form) + "。")
+
+    # 4. the same phrase with a different particle. Particles already used in
+    # this sentence come first — a particle that fits the sentence elsewhere is
+    # a real choice, a random one is often obviously absurd.
+    recorded = [i["term"] for i in bank if i["category"] == "particle"]
+    here = [p for p in recorded if p in ASSEMBLY_CUT and p in strip_furigana(sentence)]
+    for chunk in chunks:
+        offer(_swap_particle(chunk, here or recorded, rng))
+        offer(_swap_particle(chunk, recorded, rng))
+
+    return out[:want]
+
+
+def _fully_annotated(text: str) -> bool:
+    """True when no kanji in `text` is left without its reading."""
+    for match in re.finditer(r"[一-鿿々]+", text):
+        rest = text[match.end():]
+        if not (rest.startswith("（") and FURIGANA_RE.match(rest)):
+            return False
+    return True
+
+
+def make_assembly(
+    item: dict, bank: list[dict], rng: random.Random, confusion,
+    avoid: set[str] | None = None, distractors: int = 2,
+    usage: dict[str, list[dict]] | None = None,
+    personal: dict[str, dict] | None = None,
+) -> dict | None:
+    """Put the tiles in order to build the sentence."""
+    avoid = avoid or set()
+    personal = personal or {}
+
+    if item["category"] == "mistake":
+        if not item.get("corrections"):
+            return None
+        pair = item["corrections"][0]
+        source = {"ja": pair["ja"], "zh": pair.get("zh", "")}
+        # The recorded wrong sentence is the best possible distractor: it is the
+        # mistake this entry exists to record.
+        seeded = [c for c in chunk_sentence(item["wrong"]) if c not in chunk_sentence(pair["ja"])]
+    elif item["category"] == "verb_form":
+        picked = _pick_usage(item, usage or {}, rng, avoid)
+        if not picked:
+            return None
+        source, seeded = {"ja": picked["ja"], "zh": picked["zh"]}, []
+    elif item["id"] in personal:
+        # The sentence they got wrong, rebuilt rather than rewritten: the tiles
+        # from their own wrong version sit there as the tempting choice.
+        record = personal[item["id"]]
+        source = {"ja": record["expected"], "zh": ""}
+        for example in item["examples"]:
+            if strip_furigana(example["ja"]) == strip_furigana(record["expected"]):
+                source = {"ja": example["ja"], "zh": example["zh"]}
+                break
+        right = chunk_sentence(source["ja"])
+        seeded = [c for c in chunk_sentence(record["given"]) if c not in right]
+    else:
+        if not item["examples"]:
+            return None
+        examples = list(item["examples"])
+        rng.shuffle(examples)
+        examples.sort(key=lambda e: e["ja"] in avoid)
+        source, seeded = examples[0], []
+
+    if not source["zh"] or KANA_ANY_RE.search(source["zh"]):
+        return None
+
+    chunks = chunk_sentence(source["ja"])
+    if not (ASSEMBLY_MIN_CHUNKS <= len(chunks) <= ASSEMBLY_MAX_CHUNKS):
+        return None
+    if "".join(chunks) != source["ja"]:
+        return None
+
+    # Seeded tiles come from a sentence that was wrong, so they can be malformed
+    # in ways a generated distractor never is; anything shorter than two
+    # characters is debris rather than a choice. They also have to *look* like
+    # the rest: every correct tile carries furigana, so a tile with bare kanji
+    # is identifiable as the spare one without reading any of it.
+    wrong = [
+        c for c in seeded
+        if c not in chunks and len(strip_furigana(c)) >= 2 and _fully_annotated(c)
+    ][:distractors]
+    if len(wrong) < distractors:
+        wrong += assembly_distractors(
+            item, source["ja"], chunks, bank, rng, confusion, distractors - len(wrong)
+        )
+
+    tiles = chunks + wrong
+    rng.shuffle(tiles)
+    # A shuffle that happens to come out in order would show the answer.
+    if len(tiles) > 1 and tiles == chunks:
+        tiles = tiles[1:] + tiles[:1]
+
+    return {
+        "type": "assembly",
+        "item_id": item["id"],
+        "prompt": "把下面的词块排成一句日语（有多余的词块）："
+        if wrong else "把下面的词块排成一句日语：",
+        "sentence_zh": source["zh"],
+        "tiles": tiles,
+        "answer": source["ja"],
+        "answer_plain": strip_furigana(source["ja"]),
+        "accepted": [strip_furigana(source["ja"])],
+        "explanation": f"{item['id']}　参考答案：{source['ja']}\n{_reading_label(item)}：{item['meaning_zh']}",
+        "source": item["source"],
+        "probe": source["ja"],
+    }
+
+
 def make_correction(item: dict, rng: random.Random) -> dict | None:
     """Error correction, built from a recorded mistake (guide §8.3)."""
     if item["category"] != "mistake" or not item.get("corrections"):
@@ -720,6 +1037,14 @@ def personal_errors(mistakes: list[dict]) -> dict[str, dict]:
         if not given or not expected or row.get("near"):
             continue
         if strip_furigana(given) == strip_furigana(expected):
+            continue
+        # A stray keystroke is not an attempt worth handing back. One record
+        # holds a bare 「い」 against a twelve-character sentence; replayed, it
+        # became a one-character tile and a "fix this" question with nothing to
+        # fix. Short answers to short questions are fine — it is the ratio that
+        # separates a slip from a try.
+        plain_given, plain_expected = strip_furigana(given), strip_furigana(expected)
+        if len(plain_given) < 2 or len(plain_given) < len(plain_expected) / 3:
             continue
         latest[row["item_id"]] = {
             "given": given,
@@ -1318,6 +1643,7 @@ def build_exercise(
     personal: dict[str, dict],
     usage: dict[str, list[dict]],
     exclude: set[str] | None = None,
+    distractors: int = 2,
 ) -> dict | None:
     """Build one exercise, trying the requested formats in order.
 
@@ -1335,6 +1661,9 @@ def build_exercise(
         "mcq_reading": lambda: make_mcq_reading(item, bank, rng, confusion),
         "fill_blank": lambda: make_fill_blank(item, rng, avoid),
         "translation": lambda: make_translation(item, rng, avoid),
+        "assembly": lambda: make_assembly(
+            item, bank, rng, confusion, avoid, distractors, usage, personal
+        ),
         "verb_form_choice": lambda: make_verb_form_choice(item, usage, rng, avoid),
         "verb_translation": lambda: make_verb_translation(item, usage, rng, avoid),
     }
@@ -1366,31 +1695,47 @@ FORMAT_DISPLAY = {
     "mcq_reading": "mcq",
     "fill_blank": "fill_blank",
     "translation": "translation",
+    "assembly": "assembly",
 }
 
 
 def candidate_formats(
-    item: dict, personal: dict[str, dict], allow_conjugation: bool = True
+    item: dict, personal: dict[str, dict], allow_conjugation: bool = True,
+    allow_production: bool = True,
 ) -> list[str]:
     """Formats this item could plausibly support, best first.
 
     `allow_conjugation` is off whenever the day carries its own drill block:
     form conversion belongs there, and spending one of the daily five on it
     would ask the same thing twice in one sitting.
+
+    `allow_production` is off once the day has had its whole-sentence question,
+    and for anything not yet mastered. 词块排序 takes over in those slots: it
+    still tests word order, particles and verb form, but hands over the recall.
     """
+    def allowed(formats: list[str]) -> list[str]:
+        return [f for f in formats if allow_production or f not in PRODUCTION_FORMATS]
+
     if item["category"] == "mistake":
-        return ["correction" if item.get("severity") == "error" else "naturalness"]
+        if item.get("severity") != "error":
+            return ["naturalness", "assembly"]
+        # The recorded wrong sentence makes an ideal distractor tile, so the
+        # assembly version of a mistake asks the same thing more gently.
+        return allowed(["correction"]) + ["assembly"]
     if item["category"] == "verb_form":
         # Without the drill block the plain conversion is still the best question
         # for a verb-table row. With it, the same verb is asked the harder way:
         # decide the form from the sentence, or produce the whole sentence.
-        harder = ["verb_form_choice", "verb_translation", "mcq_reading"]
+        harder = allowed(["verb_form_choice", "assembly", "verb_translation", "mcq_reading"])
         return (["conjugation"] + harder) if allow_conjugation else harder
-    formats = ["fill_blank", "translation", "mcq_meaning", "mcq_reading"]
+    formats = allowed(["assembly", "fill_blank", "translation", "mcq_meaning", "mcq_reading"])
     # Re-testing a sentence the learner actually got wrong beats any generated
     # question for that item, so it goes first when one exists (guide §5.1).
-    if item["id"] in personal:
+    if item["id"] in personal and allow_production:
         return ["personal_correction"] + formats
+    if item["id"] in personal:
+        # Still the priority item, just asked the gentler way.
+        return ["assembly"] + [f for f in formats if f != "assembly"]
     return formats
 
 
@@ -1457,6 +1802,24 @@ def quality_check(
                 problems.append(f"{tag}: fewer than 2 options")
         if ex["type"] == "fill_blank" and "＿＿＿" not in (ex.get("sentence") or ""):
             problems.append(f"{tag}: blank marker missing")
+        if ex["type"] == "assembly":
+            tiles = ex.get("tiles") or []
+            if len(tiles) != len(set(tiles)):
+                problems.append(f"{tag}: duplicate tiles")
+            if len(tiles) < 2:
+                problems.append(f"{tag}: fewer than 2 tiles")
+            # The answer has to be buildable out of the tiles on offer, or the
+            # question cannot be answered at all.
+            remaining, target = list(tiles), ex.get("answer", "")
+            while target:
+                step = next((c for c in remaining if target.startswith(c)), None)
+                if step is None:
+                    problems.append(f"{tag}: the tiles cannot build the answer")
+                    break
+                remaining.remove(step)
+                target = target[len(step):]
+            if not ex.get("sentence_zh"):
+                problems.append(f"{tag}: no Chinese prompt to assemble from")
 
     item_ids = [ex["item_id"] for ex in exercises]
     if len(set(item_ids)) != len(item_ids):
@@ -1513,6 +1876,7 @@ def build_main_block(
 
     exercises: list[dict] = []
     used_formats: dict[str, int] = {}
+    produced = 0   # whole-sentence questions placed so far
     # Spares to draw on when a picked item cannot produce a question at all —
     # otherwise the day silently comes up short and the quality check kills it.
     spares = [it for it in pool if it["id"] not in {s["id"] for s in selected}]
@@ -1520,7 +1884,15 @@ def build_main_block(
     queue = list(selected)
     while queue and len(exercises) < count:
         item = queue.pop(0)
-        options = candidate_formats(item, personal, allow_conjugation)
+        # A whole-sentence question is only fair on something already answered
+        # right before; a word met for the first time gets 词块排序 instead.
+        # No exemption for the learner's own replayed mistakes: exempting them
+        # handed the single hardest slot to the two weakest items on record
+        # （掌握度 0.25）on 27 days out of 30. Their wrong sentence still comes
+        # back — as a distractor tile in the assembly question.
+        score = mastery.get(item["id"], {}).get("mastery", 0.0)
+        allow_production = produced < PRODUCTION_CAP and score >= PRODUCTION_MASTERY
+        options = candidate_formats(item, personal, allow_conjugation, allow_production)
         if options and options[0] == "personal_correction":
             # A personal correction is a deliberate priority, not something to be
             # shuffled away for the sake of format balance.
@@ -1537,16 +1909,25 @@ def build_main_block(
                 wanted[:2] = head
         else:
             wanted = order_by_balance(options, used_formats, rng)
+        banned = set() if allow_conjugation else {"conjugation"}
+        if not allow_production:
+            banned |= PRODUCTION_FORMATS
         ex = build_exercise(
             item, bank, wanted, rng, confusion, recent_probes, personal, usage,
-            exclude=None if allow_conjugation else {"conjugation"},
+            exclude=banned or None,
+            # More spare tiles once an item is solid, so the format keeps some
+            # bite instead of becoming a two-tile formality.
+            distractors=1 if score < 0.5 else (2 if score < MASTERY_THRESHOLD else 3),
         )
         if ex is None:
             if spares:
                 queue.append(spares.pop(0))
             continue
         ex["n"] = len(exercises) + 1
-        display = FORMAT_DISPLAY.get(ex.pop("format_key", ""), ex["type"])
+        format_key = ex.pop("format_key", "")
+        if format_key in PRODUCTION_FORMATS:
+            produced += 1
+        display = FORMAT_DISPLAY.get(format_key, ex["type"])
         used_formats[display] = used_formats.get(display, 0) + 1
         exercises.append(ex)
     return exercises

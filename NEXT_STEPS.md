@@ -5,7 +5,7 @@
 > This is a working list for the exercise app, not handbook knowledge. Items are
 > removed once done; completed work is recorded in `CHANGELOG.md` instead.
 
-现状基线：`v0.14.1`（2026-08-23）。
+现状基线：`v0.15.0`（2026-12-13）。
 
 ## 优先级 | Priority order
 
