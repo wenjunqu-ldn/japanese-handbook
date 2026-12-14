@@ -245,3 +245,13 @@
 {"date": "2026-11-21", "item_id": "W-N191", "type": "mcq", "correct": true, "reporter": "wenjunqu-ldn", "recorded_at": "2026-11-21T09:53:03.495866+00:00", "issue": "62"}
 {"date": "2026-11-21", "item_id": "G-005", "type": "correction", "correct": false, "reporter": "wenjunqu-ldn", "recorded_at": "2026-11-21T09:53:03.495866+00:00", "issue": "62"}
 {"date": "2026-11-21", "item_id": "W-V043", "type": "conjugation", "correct": false, "reporter": "wenjunqu-ldn", "recorded_at": "2026-11-21T09:53:03.495866+00:00", "issue": "62"}
+{"date": "2026-12-14", "item_id": "W-N015", "type": "assembly", "correct": true, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-14T21:55:39.508776+00:00", "issue": "65"}
+{"date": "2026-12-14", "item_id": "W-I007", "type": "fill_blank", "correct": true, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-14T21:55:39.508776+00:00", "issue": "65"}
+{"date": "2026-12-14", "item_id": "W-V039", "type": "mcq", "correct": true, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-14T21:55:39.508776+00:00", "issue": "65"}
+{"date": "2026-12-14", "item_id": "VF-056", "type": "conjugation", "correct": true, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-14T21:55:39.508776+00:00", "issue": "65"}
+{"date": "2026-12-14", "item_id": "VF-039", "type": "conjugation", "correct": true, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-14T21:55:39.508776+00:00", "issue": "65"}
+{"date": "2026-12-14", "item_id": "VF-017", "type": "conjugation", "correct": true, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-14T21:55:39.508776+00:00", "issue": "65"}
+{"date": "2026-12-14", "item_id": "VF-003", "type": "conjugation", "correct": true, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-14T21:55:39.508776+00:00", "issue": "65"}
+{"date": "2026-12-14", "item_id": "W-V079", "type": "mcq", "correct": false, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-14T21:55:39.508776+00:00", "issue": "65"}
+{"date": "2026-12-14", "item_id": "G-005", "type": "fill_blank", "correct": false, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-14T21:55:39.508776+00:00", "issue": "65"}
+{"date": "2026-12-14", "item_id": "W-V020", "type": "conjugation", "correct": false, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-14T21:55:39.508776+00:00", "issue": "65"}

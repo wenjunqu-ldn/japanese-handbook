@@ -65,3 +65,6 @@
 {"date": "2026-11-16", "item_id": "W-V080", "type": "fill_blank", "reporter": "wenjunqu-ldn", "recorded_at": "2026-11-16T15:05:46.600747+00:00", "issue": "61", "given": "誕生しました", "expected": "生まれました", "near": true}
 {"date": "2026-11-21", "item_id": "G-005", "type": "correction", "reporter": "wenjunqu-ldn", "recorded_at": "2026-11-21T09:53:03.495866+00:00", "issue": "62", "given": "ために", "expected": "なるために", "near": true}
 {"date": "2026-11-21", "item_id": "W-V043", "type": "conjugation", "reporter": "wenjunqu-ldn", "recorded_at": "2026-11-21T09:53:03.495866+00:00", "issue": "62", "given": "挨拶さない", "expected": "挨拶しない", "near": true}
+{"date": "2026-12-14", "item_id": "W-V079", "type": "mcq", "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-14T21:55:39.508776+00:00", "issue": "65"}
+{"date": "2026-12-14", "item_id": "G-005", "type": "fill_blank", "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-14T21:55:39.508776+00:00", "issue": "65", "given": "ように", "expected": "なるために", "near": false}
+{"date": "2026-12-14", "item_id": "W-V020", "type": "conjugation", "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-14T21:55:39.508776+00:00", "issue": "65", "given": "きづない", "expected": "気づかない", "near": true}
