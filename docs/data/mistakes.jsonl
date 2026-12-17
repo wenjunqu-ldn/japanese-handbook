@@ -71,3 +71,4 @@
 {"date": "2026-12-15", "item_id": "W-V053", "type": "fill_blank", "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-15T22:32:36.134139+00:00", "issue": "66", "given": "なみます", "expected": "撫でました", "near": false}
 {"date": "2026-12-15", "item_id": "W-V043", "type": "fill_blank", "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-15T22:32:36.134139+00:00", "issue": "66", "given": "さつずいします", "expected": "挨拶しました", "near": false}
 {"date": "2026-12-15", "item_id": "W-V004", "type": "conjugation", "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-15T22:32:36.134139+00:00", "issue": "66", "given": "こたった", "expected": "答えた", "near": false}
+{"date": "2026-12-17", "item_id": "E-026", "type": "fill_blank", "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-17T21:41:23.803954+00:00", "issue": "67", "given": "ただ", "expected": "だったんですね", "near": false}
