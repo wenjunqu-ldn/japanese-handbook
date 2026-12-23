@@ -1,0 +1,593 @@
+{
+  "date": "2026-12-23",
+  "generated_from": "handbook/ (grammar, particles, expressions, vocabulary, verbs, mistakes, Duolingo)",
+  "count": 5,
+  "review_item_ids": [
+    "G-005",
+    "VF-090",
+    "VF-092",
+    "W-ADV002",
+    "W-I005",
+    "W-N088",
+    "W-N165",
+    "W-V012",
+    "W-V053",
+    "W-V080"
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "item_id": "VF-022",
+      "prompt": "「泳ぐ」的读音是？",
+      "options": [
+        "すわる",
+        "はなす",
+        "きる",
+        "およぐ"
+      ],
+      "answer": "およぐ",
+      "explanation": "VF-022　泳ぐ（およぐ）：游泳",
+      "source": "handbook/02-Verbs.md#V-004",
+      "n": 1
+    },
+    {
+      "type": "fill_blank",
+      "item_id": "W-V080",
+      "prompt": "在空格处填入合适的词（可写汉字或假名）：",
+      "sentence": "私（わたし）は京都（きょうと）で＿＿＿。",
+      "sentence_zh": "我出生在京都。",
+      "answer": "生まれました",
+      "accepted": [
+        "生まれました"
+      ],
+      "hint": "提示：出生；诞生",
+      "explanation": "W-V080　完整句子：私（わたし）は京都（きょうと）で生（う）まれました。\n我出生在京都。\n生まれる（うまれる）：出生；诞生",
+      "source": "handbook/05-Vocabulary.md",
+      "probe": "私（わたし）は京都（きょうと）で生（う）まれました。",
+      "n": 2
+    },
+    {
+      "type": "assembly",
+      "item_id": "W-ADV002",
+      "prompt": "把下面的词块排成一句日语（有多余的词块）：",
+      "sentence_zh": "我希望大家多吃一些蔬菜。",
+      "tiles": [
+        "食（た）べてほしいです。",
+        "みんなにに",
+        "っと野菜（やさい）を",
+        "みんなにも"
+      ],
+      "answer": "みんなにもっと野菜（やさい）を食（た）べてほしいです。",
+      "answer_plain": "みんなにもっと野菜を食べてほしいです。",
+      "accepted": [
+        "みんなにもっと野菜を食べてほしいです。"
+      ],
+      "explanation": "W-ADV002　参考答案：みんなにもっと野菜（やさい）を食（た）べてほしいです。\nもっと：更加；再多一些",
+      "source": "handbook/05-Vocabulary.md",
+      "probe": "みんなにもっと野菜（やさい）を食（た）べてほしいです。",
+      "n": 3
+    },
+    {
+      "type": "assembly",
+      "item_id": "W-ADV022",
+      "prompt": "把下面的词块排成一句日语（有多余的词块）：",
+      "sentence_zh": "姑且带把伞去。",
+      "tiles": [
+        "一応（いちおう）傘（かさ）も",
+        "一応（いちおう）傘（かさ）を",
+        "持（も）っていきます。"
+      ],
+      "answer": "一応（いちおう）傘（かさ）を持（も）っていきます。",
+      "answer_plain": "一応傘を持っていきます。",
+      "accepted": [
+        "一応傘を持っていきます。"
+      ],
+      "explanation": "W-ADV022　参考答案：一応（いちおう）傘（かさ）を持（も）っていきます。\n一応（いちおう）：姑且；以防万一",
+      "source": "handbook/05-Vocabulary.md",
+      "probe": "一応（いちおう）傘（かさ）を持（も）っていきます。",
+      "n": 4
+    },
+    {
+      "type": "translation",
+      "item_id": "W-V010",
+      "prompt": "把下面的中文翻译成日语：",
+      "sentence_zh": "可以从这里面选择三个。",
+      "hint": "提示：使用 選ぶ（えらぶ）",
+      "answer": "この中（なか）から三（みっ）つ選（えら）べます。",
+      "answer_plain": "この中から三つ選べます。",
+      "accepted": [
+        "この中から三つ選べます。"
+      ],
+      "explanation": "W-V010　参考答案：この中（なか）から三（みっ）つ選（えら）べます。\n選ぶ：选择",
+      "source": "handbook/05-Vocabulary.md",
+      "probe": "この中（なか）から三（みっ）つ選（えら）べます。",
+      "n": 5
+    }
+  ],
+  "drill_count": 5,
+  "drills": [
+    {
+      "type": "conjugation",
+      "item_id": "W-V058",
+      "prompt": "「泊まる（とまる）」（辞书形）→ 写出た形：",
+      "verb": "泊まる",
+      "verb_reading": "とまる",
+      "verb_class": "五段／自动词",
+      "source_label": "辞书形",
+      "source_form": "泊まる",
+      "form_label": "た形",
+      "meaning_zh": "住宿；过夜",
+      "answer": "泊まった",
+      "accepted": [
+        "とまった",
+        "泊まった"
+      ],
+      "explanation": "W-V058　泊まる（とまる）［五段／自动词］\n辞书形：泊まる｜ます形：泊まります｜て形：泊まって｜た形：泊まった｜ない形：泊まらない\n意思：住宿；过夜",
+      "source": "handbook/05-Vocabulary.md",
+      "n": 1
+    },
+    {
+      "type": "conjugation",
+      "item_id": "VF-076",
+      "prompt": "「待って（まって）」（て形）→ 写出辞书形：",
+      "verb": "待つ",
+      "verb_reading": "まつ",
+      "verb_class": "五段",
+      "source_label": "て形",
+      "source_form": "待って",
+      "form_label": "辞书形",
+      "meaning_zh": "等待",
+      "answer": "待つ",
+      "accepted": [
+        "まつ",
+        "待つ"
+      ],
+      "explanation": "VF-076　待つ（まつ）［五段］\n辞书形：待つ｜ます形：待ちます｜て形：待って｜た形：待った｜ない形：待たない｜可能形：待てる\n意思：等待",
+      "source": "handbook/02-Verbs.md#V-004",
+      "n": 2
+    },
+    {
+      "type": "conjugation",
+      "item_id": "W-V011",
+      "prompt": "「誘います（さそいます）」（ます形）→ 写出て形：",
+      "verb": "誘う",
+      "verb_reading": "さそう",
+      "verb_class": "五段",
+      "source_label": "ます形",
+      "source_form": "誘います",
+      "form_label": "て形",
+      "meaning_zh": "邀请",
+      "answer": "誘って",
+      "accepted": [
+        "さそって",
+        "誘って"
+      ],
+      "explanation": "W-V011　誘う（さそう）［五段］\n辞书形：誘う｜ます形：誘います｜て形：誘って｜た形：誘った｜ない形：誘わない｜可能形：誘える\n意思：邀请",
+      "source": "handbook/05-Vocabulary.md",
+      "n": 3
+    },
+    {
+      "type": "conjugation",
+      "item_id": "VF-090",
+      "prompt": "「旅行する（りょこうする）」（辞书形）→ 写出て形：",
+      "verb": "旅行する",
+      "verb_reading": "りょこうする",
+      "verb_class": "サ变",
+      "source_label": "辞书形",
+      "source_form": "旅行する",
+      "form_label": "て形",
+      "meaning_zh": "旅行",
+      "answer": "旅行して",
+      "accepted": [
+        "りょこうして",
+        "旅行して"
+      ],
+      "explanation": "VF-090　旅行する（りょこうする）［サ变］\n辞书形：旅行する｜ます形：旅行します｜て形：旅行して｜た形：旅行した｜ない形：旅行しない｜可能形：旅行できる\n意思：旅行",
+      "source": "handbook/02-Verbs.md#V-004",
+      "n": 4
+    },
+    {
+      "type": "conjugation",
+      "item_id": "VF-092",
+      "prompt": "「説明して（せつめいして）」（て形）→ 写出た形：",
+      "verb": "説明する",
+      "verb_reading": "せつめいする",
+      "verb_class": "サ变",
+      "source_label": "て形",
+      "source_form": "説明して",
+      "form_label": "た形",
+      "meaning_zh": "说明",
+      "answer": "説明した",
+      "accepted": [
+        "せつめいした",
+        "説明した"
+      ],
+      "explanation": "VF-092　説明する（せつめいする）［サ变］\n辞书形：説明する｜ます形：説明します｜て形：説明して｜た形：説明した｜ない形：説明しない｜可能形：説明できる\n意思：说明",
+      "source": "handbook/02-Verbs.md#V-004",
+      "n": 5
+    }
+  ],
+  "extra_exercises": [
+    [
+      {
+        "type": "assembly",
+        "item_id": "W-N088",
+        "prompt": "把下面的词块排成一句日语（有多余的词块）：",
+        "sentence_zh": "在美容院剪了头发。",
+        "tiles": [
+          "切（き）ってもらいました。",
+          "美容院（びよういん）で",
+          "サロンで",
+          "髪（かみ）を"
+        ],
+        "answer": "美容院（びよういん）で髪（かみ）を切（き）ってもらいました。",
+        "answer_plain": "美容院で髪を切ってもらいました。",
+        "accepted": [
+          "美容院で髪を切ってもらいました。"
+        ],
+        "explanation": "W-N088　参考答案：美容院（びよういん）で髪（かみ）を切（き）ってもらいました。\n髪（かみ）：头发",
+        "source": "handbook/05-Vocabulary.md",
+        "probe": "美容院（びよういん）で髪（かみ）を切（き）ってもらいました。",
+        "n": 1
+      },
+      {
+        "type": "mcq",
+        "item_id": "VF-015",
+        "prompt": "「歌う」的读音是？",
+        "options": [
+          "しる",
+          "うたう",
+          "ぬぐ",
+          "とぶ"
+        ],
+        "answer": "うたう",
+        "explanation": "VF-015　歌う（うたう）：唱歌",
+        "source": "handbook/02-Verbs.md#V-004",
+        "n": 2
+      },
+      {
+        "type": "fill_blank",
+        "item_id": "W-V089",
+        "prompt": "在空格处填入合适的词（可写汉字或假名）：",
+        "sentence": "ここで＿＿＿。",
+        "sentence_zh": "请让我在这里下车。",
+        "answer": "降ろしてください",
+        "accepted": [
+          "降ろしてください"
+        ],
+        "hint": "提示：使……下来；让（人）下车；卸下",
+        "explanation": "W-V089　完整句子：ここで降（お）ろしてください。\n请让我在这里下车。\n降ろす（おろす）：使……下来；让（人）下车；卸下",
+        "source": "handbook/05-Vocabulary.md",
+        "probe": "ここで降（お）ろしてください。",
+        "n": 3
+      },
+      {
+        "type": "mcq",
+        "item_id": "W-N044",
+        "prompt": "「両親」的读音是？",
+        "options": [
+          "りょうしん",
+          "そうじ",
+          "しお",
+          "バスてい"
+        ],
+        "answer": "りょうしん",
+        "explanation": "W-N044　両親（りょうしん）：父母",
+        "source": "handbook/05-Vocabulary.md",
+        "n": 4
+      },
+      {
+        "type": "assembly",
+        "item_id": "W-I005",
+        "prompt": "把下面的词块排成一句日语（有多余的词块）：",
+        "sentence_zh": "这个城市人很少。",
+        "tiles": [
+          "人（ひと）が",
+          "この町（まち）が",
+          "この町（まち）は",
+          "少（すく）ないです。"
+        ],
+        "answer": "この町（まち）は人（ひと）が少（すく）ないです。",
+        "answer_plain": "この町は人が少ないです。",
+        "accepted": [
+          "この町は人が少ないです。"
+        ],
+        "explanation": "W-I005　参考答案：この町（まち）は人（ひと）が少（すく）ないです。\n少ない（すくない）：数量少",
+        "source": "handbook/05-Vocabulary.md",
+        "probe": "この町（まち）は人（ひと）が少（すく）ないです。",
+        "n": 5
+      }
+    ],
+    [
+      {
+        "type": "mcq",
+        "item_id": "W-N059",
+        "prompt": "「掃除（そうじ）」的意思是？",
+        "options": [
+          "打扫",
+          "盐",
+          "身体状况",
+          "商品"
+        ],
+        "answer": "打扫",
+        "explanation": "W-N059　掃除（そうじ）：打扫",
+        "source": "handbook/05-Vocabulary.md",
+        "n": 1
+      },
+      {
+        "type": "assembly",
+        "item_id": "W-NA012",
+        "prompt": "把下面的词块排成一句日语（有多余的词块）：",
+        "sentence_zh": "这是必要的东西。",
+        "tiles": [
+          "これは必要（ひつよう）な物（もの）で",
+          "これは必要（ひつよう）な物（もの）は",
+          "す。"
+        ],
+        "answer": "これは必要（ひつよう）な物（もの）です。",
+        "answer_plain": "これは必要な物です。",
+        "accepted": [
+          "これは必要な物です。"
+        ],
+        "explanation": "W-NA012　参考答案：これは必要（ひつよう）な物（もの）です。\n必要（ひつよう）：必要的",
+        "source": "handbook/05-Vocabulary.md",
+        "probe": "これは必要（ひつよう）な物（もの）です。",
+        "n": 2
+      },
+      {
+        "type": "fill_blank",
+        "item_id": "W-N165",
+        "prompt": "在空格处填入合适的词（可写汉字或假名）：",
+        "sentence": "＿＿＿へ向（む）かって歩（ある）きました。",
+        "sentence_zh": "朝北走去。",
+        "answer": "北",
+        "accepted": [
+          "きた",
+          "北"
+        ],
+        "hint": "",
+        "explanation": "W-N165　完整句子：北（きた）へ向（む）かって歩（ある）きました。\n朝北走去。\n北（きた）：北",
+        "source": "handbook/05-Vocabulary.md",
+        "probe": "北（きた）へ向（む）かって歩（ある）きました。",
+        "n": 3
+      },
+      {
+        "type": "fill_blank",
+        "item_id": "G-005",
+        "prompt": "在空格处填入合适的词（可写汉字或假名）：",
+        "sentence": "日本語（にほんご）が上手（じょうず）に＿＿＿毎日（まいにち）練習（れんしゅう）しています。",
+        "sentence_zh": "为了日语变好，我每天坚持练习。",
+        "answer": "なるために",
+        "accepted": [
+          "なるために"
+        ],
+        "hint": "提示：表示明确目的，常译为\"为了……\"。",
+        "explanation": "G-005　完整句子：日本語（にほんご）が上手（じょうず）になるために毎日（まいにち）練習（れんしゅう）しています。\n为了日语变好，我每天坚持练习。\n～ために：表示明确目的，常译为\"为了……\"。",
+        "source": "handbook/01-Grammar.md",
+        "probe": "日本語（にほんご）が上手（じょうず）になるために毎日（まいにち）練習（れんしゅう）しています。",
+        "n": 4
+      },
+      {
+        "type": "mcq",
+        "item_id": "E-018",
+        "prompt": "「このまま」的意思是？",
+        "options": [
+          "表示保持目前的状态不变，常译为「就这样」「照现在这样」。",
+          "表示“这是从某人那里收到的东西”。",
+          "表示保持某种状态不变，或在该状态下继续做另一件事，常译为“保持……”“就……着”。",
+          "没有「みんなさん」这个说法；「さん」只接在「みな（皆）」后面。"
+        ],
+        "answer": "表示保持目前的状态不变，常译为「就这样」「照现在这样」。",
+        "explanation": "E-018　このまま：表示保持目前的状态不变，常译为「就这样」「照现在这样」。",
+        "source": "handbook/04-Expressions.md",
+        "n": 5
+      }
+    ]
+  ],
+  "extra_drills": [
+    [
+      {
+        "type": "conjugation",
+        "item_id": "W-V053",
+        "prompt": "「撫でる（なでる）」（辞书形）→ 写出た形：",
+        "verb": "撫でる",
+        "verb_reading": "なでる",
+        "verb_class": "一段／他动词",
+        "source_label": "辞书形",
+        "source_form": "撫でる",
+        "form_label": "た形",
+        "meaning_zh": "抚摸",
+        "answer": "撫でた",
+        "accepted": [
+          "なでた",
+          "撫でた"
+        ],
+        "explanation": "W-V053　撫でる（なでる）［一段／他动词］\n辞书形：撫でる｜ます形：撫でます｜て形：撫でて｜た形：撫でた｜ない形：撫でない｜可能形：撫でられる\n意思：抚摸",
+        "source": "handbook/05-Vocabulary.md",
+        "n": 1
+      },
+      {
+        "type": "conjugation",
+        "item_id": "W-V050",
+        "prompt": "「掛ける（かける）」（辞书形）→ 写出ない形：",
+        "verb": "掛ける",
+        "verb_reading": "かける",
+        "verb_class": "一段／他动词",
+        "source_label": "辞书形",
+        "source_form": "掛ける",
+        "form_label": "ない形",
+        "meaning_zh": "挂；打（电话）",
+        "answer": "掛けない",
+        "accepted": [
+          "かけない",
+          "掛けない"
+        ],
+        "explanation": "W-V050　掛ける（かける）［一段／他动词］\n辞书形：掛ける｜ます形：掛けます｜て形：掛けて｜た形：掛けた｜ない形：掛けない｜可能形：掛けられる\n意思：挂；打（电话）",
+        "source": "handbook/05-Vocabulary.md",
+        "n": 2
+      },
+      {
+        "type": "conjugation",
+        "item_id": "W-V012",
+        "prompt": "「転がって（ころがって）」（て形）→ 写出ない形：",
+        "verb": "転がる",
+        "verb_reading": "ころがる",
+        "verb_class": "五段／自动词",
+        "source_label": "て形",
+        "source_form": "転がって",
+        "form_label": "ない形",
+        "meaning_zh": "滚动；翻滚",
+        "answer": "転がらない",
+        "accepted": [
+          "ころがらない",
+          "転がらない"
+        ],
+        "explanation": "W-V012　転がる（ころがる）［五段／自动词］\n辞书形：転がる｜ます形：転がります｜て形：転がって｜た形：転がった｜ない形：転がらない\n意思：滚动；翻滚",
+        "source": "handbook/05-Vocabulary.md",
+        "n": 3
+      },
+      {
+        "type": "conjugation",
+        "item_id": "VF-026",
+        "prompt": "「返す（かえす）」（辞书形）→ 写出た形：",
+        "verb": "返す",
+        "verb_reading": "かえす",
+        "verb_class": "五段",
+        "source_label": "辞书形",
+        "source_form": "返す",
+        "form_label": "た形",
+        "meaning_zh": "归还",
+        "answer": "返した",
+        "accepted": [
+          "かえした",
+          "返した"
+        ],
+        "explanation": "VF-026　返す（かえす）［五段］\n辞书形：返す｜ます形：返します｜て形：返して｜た形：返した｜ない形：返さない｜可能形：返せる\n意思：归还",
+        "source": "handbook/02-Verbs.md#V-004",
+        "n": 4
+      },
+      {
+        "type": "conjugation",
+        "item_id": "VF-016",
+        "prompt": "「売る（うる）」（辞书形）→ 写出可能形：",
+        "verb": "売る",
+        "verb_reading": "うる",
+        "verb_class": "五段",
+        "source_label": "辞书形",
+        "source_form": "売る",
+        "form_label": "可能形",
+        "meaning_zh": "卖",
+        "answer": "売れる",
+        "accepted": [
+          "うれる",
+          "売れる"
+        ],
+        "explanation": "VF-016　売る（うる）［五段］\n辞书形：売る｜ます形：売ります｜て形：売って｜た形：売った｜ない形：売らない｜可能形：売れる\n意思：卖",
+        "source": "handbook/02-Verbs.md#V-004",
+        "n": 5
+      }
+    ],
+    [
+      {
+        "type": "conjugation",
+        "item_id": "VF-038",
+        "prompt": "「困ります（こまります）」（ます形）→ 写出ない形：",
+        "verb": "困る",
+        "verb_reading": "こまる",
+        "verb_class": "五段",
+        "source_label": "ます形",
+        "source_form": "困ります",
+        "form_label": "ない形",
+        "meaning_zh": "为难；困扰",
+        "answer": "困らない",
+        "accepted": [
+          "こまらない",
+          "困らない"
+        ],
+        "explanation": "VF-038　困る（こまる）［五段］\n辞书形：困る｜ます形：困ります｜て形：困って｜た形：困った｜ない形：困らない｜可能形：困れる\n意思：为难；困扰",
+        "source": "handbook/02-Verbs.md#V-004",
+        "n": 1
+      },
+      {
+        "type": "conjugation",
+        "item_id": "W-V003",
+        "prompt": "「入れる（いれる）」（辞书形）→ 写出ない形：",
+        "verb": "入れる",
+        "verb_reading": "いれる",
+        "verb_class": "一段",
+        "source_label": "辞书形",
+        "source_form": "入れる",
+        "form_label": "ない形",
+        "meaning_zh": "放入；输入；加入",
+        "answer": "入れない",
+        "accepted": [
+          "いれない",
+          "入れない"
+        ],
+        "explanation": "W-V003　入れる（いれる）［一段］\n辞书形：入れる｜ます形：入れます｜て形：入れて｜た形：入れた｜ない形：入れない｜可能形：入れられる\n意思：放入；输入；加入",
+        "source": "handbook/05-Vocabulary.md",
+        "n": 2
+      },
+      {
+        "type": "conjugation",
+        "item_id": "W-V033",
+        "prompt": "「怒る（おこる）」（辞书形）→ 写出て形：",
+        "verb": "怒る",
+        "verb_reading": "おこる",
+        "verb_class": "五段",
+        "source_label": "辞书形",
+        "source_form": "怒る",
+        "form_label": "て形",
+        "meaning_zh": "生气",
+        "answer": "怒って",
+        "accepted": [
+          "おこって",
+          "怒って"
+        ],
+        "explanation": "W-V033　怒る（おこる）［五段］\n辞书形：怒る｜ます形：怒ります｜て形：怒って｜た形：怒った｜ない形：怒らない｜可能形：怒れる\n意思：生气",
+        "source": "handbook/05-Vocabulary.md",
+        "n": 3
+      },
+      {
+        "type": "conjugation",
+        "item_id": "W-V028",
+        "prompt": "「注文して（ちゅうもんして）」（て形）→ 写出可能形：",
+        "verb": "注文する",
+        "verb_reading": "ちゅうもんする",
+        "verb_class": "サ变",
+        "source_label": "て形",
+        "source_form": "注文して",
+        "form_label": "可能形",
+        "meaning_zh": "点菜；订购",
+        "answer": "注文できる",
+        "accepted": [
+          "ちゅうもんできる",
+          "注文できる"
+        ],
+        "explanation": "W-V028　注文する（ちゅうもんする）［サ变］\n辞书形：注文する｜ます形：注文します｜て形：注文して｜た形：注文した｜ない形：注文しない｜可能形：注文できる\n意思：点菜；订购",
+        "source": "handbook/05-Vocabulary.md",
+        "n": 4
+      },
+      {
+        "type": "conjugation",
+        "item_id": "W-V059",
+        "prompt": "「光る（ひかる）」（辞书形）→ 写出て形：",
+        "verb": "光る",
+        "verb_reading": "ひかる",
+        "verb_class": "五段／自动词",
+        "source_label": "辞书形",
+        "source_form": "光る",
+        "form_label": "て形",
+        "meaning_zh": "发光",
+        "answer": "光って",
+        "accepted": [
+          "ひかって",
+          "光って"
+        ],
+        "explanation": "W-V059　光る（ひかる）［五段／自动词］\n辞书形：光る｜ます形：光ります｜て形：光って｜た形：光った｜ない形：光らない\n意思：发光",
+        "source": "handbook/05-Vocabulary.md",
+        "n": 5
+      }
+    ]
+  ]
+}
