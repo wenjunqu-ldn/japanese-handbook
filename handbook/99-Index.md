@@ -59,6 +59,7 @@
 - [G-056 ～てしまう](01-Grammar.md#G-056)
 - [G-057 AというB](01-Grammar.md#G-057)
 - [G-058 名词＋的（～的な）](01-Grammar.md#G-058)
+- [G-059 ～なければ／～なければならない](01-Grammar.md#G-059)
 
 ## Verbs
 - [V-001 动词分类](02-Verbs.md#V-001)
@@ -117,6 +118,7 @@
 - [E-027 失礼します／お先に失礼します](04-Expressions.md#E-027)
 - [E-028 今度／また今度](04-Expressions.md#E-028)
 - [E-029 それはちょっと……](04-Expressions.md#E-029)
+- [E-030 じゃあ／では／それでは](04-Expressions.md#E-030)
 
 ## Vocabulary
 
@@ -339,6 +341,11 @@
 - [W-N216 体操](05-Vocabulary.md#W-N216)
 - [W-N217 貯金](05-Vocabulary.md#W-N217)
 - [W-N218 預金](05-Vocabulary.md#W-N218)
+- [W-N219 将来](05-Vocabulary.md#W-N219)
+- [W-N220 意見](05-Vocabulary.md#W-N220)
+- [W-N221 自分](05-Vocabulary.md#W-N221)
+- [W-N222 裏](05-Vocabulary.md#W-N222)
+- [W-N223 後ろ](05-Vocabulary.md#W-N223)
 - [W-V001 進む](05-Vocabulary.md#W-V001)
 - [W-V002 送る](05-Vocabulary.md#W-V002)
 - [W-V003 入れる](05-Vocabulary.md#W-V003)
@@ -442,6 +449,10 @@
 - [W-V101 呼ぶ](05-Vocabulary.md#W-V101)
 - [W-V102 取る](05-Vocabulary.md#W-V102)
 - [W-V103 変える](05-Vocabulary.md#W-V103)
+- [W-V104 間違う](05-Vocabulary.md#W-V104)
+- [W-V105 間違える](05-Vocabulary.md#W-V105)
+- [W-V106 信じる](05-Vocabulary.md#W-V106)
+- [W-V107 考える](05-Vocabulary.md#W-V107)
 - [W-I001 気持ち悪い](05-Vocabulary.md#W-I001)
 - [W-I002 ひどい](05-Vocabulary.md#W-I002)
 - [W-I003 怖い](05-Vocabulary.md#W-I003)
