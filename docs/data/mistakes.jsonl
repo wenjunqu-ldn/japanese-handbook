@@ -76,3 +76,5 @@
 {"date": "2026-12-20", "item_id": "VF-090", "type": "conjugation", "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-20T09:46:25.374035+00:00", "issue": "68", "given": "旅行せる", "expected": "旅行できる", "near": true}
 {"date": "2026-12-21", "item_id": "W-V080", "type": "fill_blank", "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-21T09:08:06.212930+00:00", "issue": "69", "given": "誕生", "expected": "生まれました", "near": false}
 {"date": "2026-12-21", "item_id": "VF-085", "type": "conjugation", "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-21T09:08:06.212930+00:00", "issue": "69", "given": "分かって", "expected": "分かった", "near": true}
+{"date": "2026-12-27", "item_id": "G-025", "type": "correction", "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-27T23:31:05.398680+00:00", "issue": "70", "given": "みんながたくさん野菜を食べるとほしです", "expected": "考えてほしい", "near": false}
+{"date": "2026-12-27", "item_id": "W-I039", "type": "fill_blank", "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-27T23:31:05.398680+00:00", "issue": "70", "given": "みちかい", "expected": "低い", "near": false}

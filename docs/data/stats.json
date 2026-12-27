@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T09:08:06.212930+00:00",
-  "total_misses": 78,
-  "distinct_items": 46,
+  "updated_at": "2026-12-27T23:31:05.398680+00:00",
+  "total_misses": 80,
+  "distinct_items": 47,
   "top_missed": [
     {
       "item_id": "W-N163",
@@ -29,6 +29,10 @@
     },
     {
       "item_id": "DUO-076",
+      "misses": 2
+    },
+    {
+      "item_id": "G-025",
       "misses": 2
     },
     {
@@ -77,10 +81,6 @@
     },
     {
       "item_id": "W-V008",
-      "misses": 2
-    },
-    {
-      "item_id": "W-V013",
       "misses": 2
     }
   ]
