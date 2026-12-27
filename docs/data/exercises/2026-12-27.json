@@ -1,0 +1,596 @@
+{
+  "date": "2026-12-27",
+  "generated_from": "handbook/ (grammar, particles, expressions, vocabulary, verbs, mistakes, Duolingo)",
+  "count": 5,
+  "review_item_ids": [
+    "G-005",
+    "G-025",
+    "VF-085",
+    "VF-090",
+    "W-ADV002",
+    "W-I005",
+    "W-N088",
+    "W-N165",
+    "W-V012",
+    "W-V080"
+  ],
+  "exercises": [
+    {
+      "type": "correction",
+      "item_id": "G-025",
+      "prompt": "这是你在 2026-08-28 写过的答案，请改成正确的说法：",
+      "wrong_sentence": "考えるが欲しい",
+      "sentence_zh": "我希望大家多吃一些蔬菜。",
+      "answer": "考えてほしい",
+      "answer_plain": "考えてほしい",
+      "accepted": [
+        "考えてほしい"
+      ],
+      "explanation": "G-025　你写的：考えるが欲しい\n参考答案：考えてほしい\n～てほしい：表示希望别人做某事，常译为“希望……做……”。",
+      "source": "handbook/01-Grammar.md",
+      "personal": true,
+      "n": 1
+    },
+    {
+      "type": "assembly",
+      "item_id": "W-V057",
+      "prompt": "把下面的词块排成一句日语（有多余的词块）：",
+      "sentence_zh": "过了马路。",
+      "tiles": [
+        "渡（わた）りました。",
+        "道（みち）が",
+        "道（みち）を",
+        "渡（わた）らない。",
+        "渡（わた）ります。"
+      ],
+      "answer": "道（みち）を渡（わた）りました。",
+      "answer_plain": "道を渡りました。",
+      "accepted": [
+        "道を渡りました。"
+      ],
+      "explanation": "W-V057　参考答案：道（みち）を渡（わた）りました。\n渡る（わたる）：过（马路、桥）",
+      "source": "handbook/05-Vocabulary.md",
+      "probe": "道（みち）を渡（わた）りました。",
+      "n": 2
+    },
+    {
+      "type": "mcq",
+      "item_id": "W-ADV002",
+      "prompt": "「もっと」的意思是？",
+      "options": [
+        "很多；大量",
+        "暂时；一会儿",
+        "一点；稍微；（委婉）有点不方便",
+        "更加；再多一些"
+      ],
+      "answer": "更加；再多一些",
+      "explanation": "W-ADV002　もっと：更加；再多一些",
+      "source": "handbook/05-Vocabulary.md",
+      "n": 3
+    },
+    {
+      "type": "fill_blank",
+      "item_id": "W-I039",
+      "prompt": "在空格处填入合适的词（可写汉字或假名）：",
+      "sentence": "彼（かれ）は背（せ）が＿＿＿です。",
+      "sentence_zh": "他个子矮。",
+      "answer": "低い",
+      "accepted": [
+        "ひくい",
+        "低い"
+      ],
+      "hint": "",
+      "explanation": "W-I039　完整句子：彼（かれ）は背（せ）が低（ひく）いです。\n他个子矮。\n低い（ひくい）：矮的；低的",
+      "source": "handbook/05-Vocabulary.md",
+      "probe": "彼（かれ）は背（せ）が低（ひく）いです。",
+      "n": 4
+    },
+    {
+      "type": "fill_blank",
+      "item_id": "W-V080",
+      "prompt": "在空格处填入合适的词（可写汉字或假名）：",
+      "sentence": "私（わたし）は京都（きょうと）で＿＿＿。",
+      "sentence_zh": "我出生在京都。",
+      "answer": "生まれました",
+      "accepted": [
+        "生まれました"
+      ],
+      "hint": "提示：出生；诞生",
+      "explanation": "W-V080　完整句子：私（わたし）は京都（きょうと）で生（う）まれました。\n我出生在京都。\n生まれる（うまれる）：出生；诞生",
+      "source": "handbook/05-Vocabulary.md",
+      "probe": "私（わたし）は京都（きょうと）で生（う）まれました。",
+      "n": 5
+    }
+  ],
+  "drill_count": 5,
+  "drills": [
+    {
+      "type": "conjugation",
+      "item_id": "VF-012",
+      "prompt": "「います」（ます形）→ 写出可能形：",
+      "verb": "いる",
+      "verb_reading": "いる",
+      "verb_class": "一段",
+      "source_label": "ます形",
+      "source_form": "います",
+      "form_label": "可能形",
+      "meaning_zh": "有；存在（人或动物）",
+      "answer": "いられる",
+      "accepted": [
+        "いられる"
+      ],
+      "explanation": "VF-012　いる（いる）［一段］\n辞书形：いる｜ます形：います｜て形：いて｜た形：いた｜ない形：いない｜可能形：いられる\n意思：有；存在（人或动物）",
+      "source": "handbook/02-Verbs.md#V-004",
+      "n": 1
+    },
+    {
+      "type": "conjugation",
+      "item_id": "VF-085",
+      "prompt": "「分かって（わかって）」（て形）→ 写出ない形：",
+      "verb": "分かる",
+      "verb_reading": "わかる",
+      "verb_class": "五段",
+      "source_label": "て形",
+      "source_form": "分かって",
+      "form_label": "ない形",
+      "meaning_zh": "明白",
+      "answer": "分からない",
+      "accepted": [
+        "わからない",
+        "分からない"
+      ],
+      "explanation": "VF-085　分かる（わかる）［五段］\n辞书形：分かる｜ます形：分かります｜て形：分かって｜た形：分かった｜ない形：分からない\n意思：明白",
+      "source": "handbook/02-Verbs.md#V-004",
+      "n": 2
+    },
+    {
+      "type": "conjugation",
+      "item_id": "W-V012",
+      "prompt": "「転がる（ころがる）」（辞书形）→ 写出て形：",
+      "verb": "転がる",
+      "verb_reading": "ころがる",
+      "verb_class": "五段／自动词",
+      "source_label": "辞书形",
+      "source_form": "転がる",
+      "form_label": "て形",
+      "meaning_zh": "滚动；翻滚",
+      "answer": "転がって",
+      "accepted": [
+        "ころがって",
+        "転がって"
+      ],
+      "explanation": "W-V012　転がる（ころがる）［五段／自动词］\n辞书形：転がる｜ます形：転がります｜て形：転がって｜た形：転がった｜ない形：転がらない\n意思：滚动；翻滚",
+      "source": "handbook/05-Vocabulary.md",
+      "n": 3
+    },
+    {
+      "type": "conjugation",
+      "item_id": "W-V033",
+      "prompt": "「怒ります（おこります）」（ます形）→ 写出て形：",
+      "verb": "怒る",
+      "verb_reading": "おこる",
+      "verb_class": "五段",
+      "source_label": "ます形",
+      "source_form": "怒ります",
+      "form_label": "て形",
+      "meaning_zh": "生气",
+      "answer": "怒って",
+      "accepted": [
+        "おこって",
+        "怒って"
+      ],
+      "explanation": "W-V033　怒る（おこる）［五段］\n辞书形：怒る｜ます形：怒ります｜て形：怒って｜た形：怒った｜ない形：怒らない｜可能形：怒れる\n意思：生气",
+      "source": "handbook/05-Vocabulary.md",
+      "n": 4
+    },
+    {
+      "type": "conjugation",
+      "item_id": "W-V007",
+      "prompt": "「付ける（つける）」（辞书形）→ 写出た形：",
+      "verb": "付ける",
+      "verb_reading": "つける",
+      "verb_class": "一段／他动词",
+      "source_label": "辞书形",
+      "source_form": "付ける",
+      "form_label": "た形",
+      "meaning_zh": "附上；安装；打开（设备）",
+      "answer": "付けた",
+      "accepted": [
+        "つけた",
+        "付けた"
+      ],
+      "explanation": "W-V007　付ける（つける）［一段／他动词］\n辞书形：付ける｜ます形：付けます｜て形：付けて｜た形：付けた｜ない形：付けない｜可能形：付けられる\n意思：附上；安装；打开（设备）",
+      "source": "handbook/05-Vocabulary.md",
+      "n": 5
+    }
+  ],
+  "extra_exercises": [
+    [
+      {
+        "type": "mcq",
+        "item_id": "W-N164",
+        "prompt": "「南（みなみ）」的意思是？",
+        "options": [
+          "下午（正午以后）",
+          "脖子",
+          "存款；积蓄；攒钱",
+          "南"
+        ],
+        "answer": "南",
+        "explanation": "W-N164　南（みなみ）：南",
+        "source": "handbook/05-Vocabulary.md",
+        "n": 1
+      },
+      {
+        "type": "mcq",
+        "item_id": "VF-030",
+        "prompt": "「貸す」的读音是？",
+        "options": [
+          "はじまる",
+          "かす",
+          "しぬ",
+          "うる"
+        ],
+        "answer": "かす",
+        "explanation": "VF-030　貸す（かす）：借出",
+        "source": "handbook/02-Verbs.md#V-004",
+        "n": 2
+      },
+      {
+        "type": "fill_blank",
+        "item_id": "W-V028",
+        "prompt": "在空格处填入合适的词（可写汉字或假名）：",
+        "sentence": "レストランで料理（りょうり）を＿＿＿。",
+        "sentence_zh": "在餐厅点了菜。",
+        "answer": "注文しました",
+        "accepted": [
+          "注文しました"
+        ],
+        "hint": "提示：点菜；订购",
+        "explanation": "W-V028　完整句子：レストランで料理（りょうり）を注文（ちゅうもん）しました。\n在餐厅点了菜。\n注文する（ちゅうもんする）：点菜；订购",
+        "source": "handbook/05-Vocabulary.md",
+        "probe": "レストランで料理（りょうり）を注文（ちゅうもん）しました。",
+        "n": 3
+      },
+      {
+        "type": "assembly",
+        "item_id": "W-N088",
+        "prompt": "把下面的词块排成一句日语（有多余的词块）：",
+        "sentence_zh": "在美容院剪了头发。",
+        "tiles": [
+          "美容院（びよういん）で",
+          "切（き）ってもらいました。",
+          "髪（かみ）を",
+          "サロンで"
+        ],
+        "answer": "美容院（びよういん）で髪（かみ）を切（き）ってもらいました。",
+        "answer_plain": "美容院で髪を切ってもらいました。",
+        "accepted": [
+          "美容院で髪を切ってもらいました。"
+        ],
+        "explanation": "W-N088　参考答案：美容院（びよういん）で髪（かみ）を切（き）ってもらいました。\n髪（かみ）：头发",
+        "source": "handbook/05-Vocabulary.md",
+        "probe": "美容院（びよういん）で髪（かみ）を切（き）ってもらいました。",
+        "n": 4
+      },
+      {
+        "type": "assembly",
+        "item_id": "W-I005",
+        "prompt": "把下面的词块排成一句日语（有多余的词块）：",
+        "sentence_zh": "这个城市人很少。",
+        "tiles": [
+          "人（ひと）が",
+          "少（すく）ないです。",
+          "この町（まち）は",
+          "この町（まち）が"
+        ],
+        "answer": "この町（まち）は人（ひと）が少（すく）ないです。",
+        "answer_plain": "この町は人が少ないです。",
+        "accepted": [
+          "この町は人が少ないです。"
+        ],
+        "explanation": "W-I005　参考答案：この町（まち）は人（ひと）が少（すく）ないです。\n少ない（すくない）：数量少",
+        "source": "handbook/05-Vocabulary.md",
+        "probe": "この町（まち）は人（ひと）が少（すく）ないです。",
+        "n": 5
+      }
+    ],
+    [
+      {
+        "type": "mcq",
+        "item_id": "W-N062",
+        "prompt": "「地下鉄（ちかてつ）」的意思是？",
+        "options": [
+          "半天",
+          "预防",
+          "方法；办法",
+          "地铁"
+        ],
+        "answer": "地铁",
+        "explanation": "W-N062　地下鉄（ちかてつ）：地铁",
+        "source": "handbook/05-Vocabulary.md",
+        "n": 1
+      },
+      {
+        "type": "assembly",
+        "item_id": "VF-007",
+        "prompt": "把下面的词块排成一句日语（有多余的词块）：",
+        "sentence_zh": "从昨天开始发烧。",
+        "tiles": [
+          "あります。",
+          "昨日（きのう）から熱（ねつ）が",
+          "昨日（きのう）から熱（ねつ）を",
+          "ない。"
+        ],
+        "answer": "昨日（きのう）から熱（ねつ）があります。",
+        "answer_plain": "昨日から熱があります。",
+        "accepted": [
+          "昨日から熱があります。"
+        ],
+        "explanation": "VF-007　参考答案：昨日（きのう）から熱（ねつ）があります。\nある（ある）：有；存在（无生命）",
+        "source": "handbook/02-Verbs.md#V-004",
+        "probe": "昨日（きのう）から熱（ねつ）があります。",
+        "n": 2
+      },
+      {
+        "type": "fill_blank",
+        "item_id": "W-N165",
+        "prompt": "在空格处填入合适的词（可写汉字或假名）：",
+        "sentence": "＿＿＿へ向（む）かって歩（ある）きました。",
+        "sentence_zh": "朝北走去。",
+        "answer": "北",
+        "accepted": [
+          "きた",
+          "北"
+        ],
+        "hint": "",
+        "explanation": "W-N165　完整句子：北（きた）へ向（む）かって歩（ある）きました。\n朝北走去。\n北（きた）：北",
+        "source": "handbook/05-Vocabulary.md",
+        "probe": "北（きた）へ向（む）かって歩（ある）きました。",
+        "n": 3
+      },
+      {
+        "type": "assembly",
+        "item_id": "VF-090",
+        "prompt": "把下面的词块排成一句日语（有多余的词块）：",
+        "sentence_zh": "想去南方国家旅行。",
+        "tiles": [
+          "旅行（りょこう）しない。",
+          "旅行（りょこう）したいです。",
+          "南（みなみ）の国（くに）へ",
+          "旅行（りょこう）します。"
+        ],
+        "answer": "南（みなみ）の国（くに）へ旅行（りょこう）したいです。",
+        "answer_plain": "南の国へ旅行したいです。",
+        "accepted": [
+          "南の国へ旅行したいです。"
+        ],
+        "explanation": "VF-090　参考答案：南（みなみ）の国（くに）へ旅行（りょこう）したいです。\n旅行する（りょこうする）：旅行",
+        "source": "handbook/02-Verbs.md#V-004",
+        "probe": "南（みなみ）の国（くに）へ旅行（りょこう）したいです。",
+        "n": 4
+      },
+      {
+        "type": "mcq",
+        "item_id": "G-005",
+        "prompt": "「～ために」的意思是？",
+        "options": [
+          "表示明确目的，常译为\"为了……\"。",
+          "表示尝试做某事，常译为“试着……”“……看看”。",
+          "表示为了达到某种状态，常译为\"为了能够……\"\"以便……\"。",
+          "表示为了做某事而去／来。"
+        ],
+        "answer": "表示明确目的，常译为\"为了……\"。",
+        "explanation": "G-005　～ために：表示明确目的，常译为\"为了……\"。",
+        "source": "handbook/01-Grammar.md",
+        "n": 5
+      }
+    ]
+  ],
+  "extra_drills": [
+    [
+      {
+        "type": "conjugation",
+        "item_id": "VF-022",
+        "prompt": "「泳ぎます（およぎます）」（ます形）→ 写出た形：",
+        "verb": "泳ぐ",
+        "verb_reading": "およぐ",
+        "verb_class": "五段",
+        "source_label": "ます形",
+        "source_form": "泳ぎます",
+        "form_label": "た形",
+        "meaning_zh": "游泳",
+        "answer": "泳いだ",
+        "accepted": [
+          "およいだ",
+          "泳いだ"
+        ],
+        "explanation": "VF-022　泳ぐ（およぐ）［五段］\n辞书形：泳ぐ｜ます形：泳ぎます｜て形：泳いで｜た形：泳いだ｜ない形：泳がない｜可能形：泳げる\n意思：游泳",
+        "source": "handbook/02-Verbs.md#V-004",
+        "n": 1
+      },
+      {
+        "type": "conjugation",
+        "item_id": "W-V025",
+        "prompt": "「遅れます（おくれます）」（ます形）→ 写出て形：",
+        "verb": "遅れる",
+        "verb_reading": "おくれる",
+        "verb_class": "一段／自动词",
+        "source_label": "ます形",
+        "source_form": "遅れます",
+        "form_label": "て形",
+        "meaning_zh": "迟到；延误",
+        "answer": "遅れて",
+        "accepted": [
+          "おくれて",
+          "遅れて"
+        ],
+        "explanation": "W-V025　遅れる（おくれる）［一段／自动词］\n辞书形：遅れる｜ます形：遅れます｜て形：遅れて｜た形：遅れた｜ない形：遅れない\n意思：迟到；延误",
+        "source": "handbook/05-Vocabulary.md",
+        "n": 2
+      },
+      {
+        "type": "conjugation",
+        "item_id": "W-V044",
+        "prompt": "「別れる（わかれる）」（辞书形）→ 写出ない形：",
+        "verb": "別れる",
+        "verb_reading": "わかれる",
+        "verb_class": "一段／自动词",
+        "source_label": "辞书形",
+        "source_form": "別れる",
+        "form_label": "ない形",
+        "meaning_zh": "分别；分手",
+        "answer": "別れない",
+        "accepted": [
+          "わかれない",
+          "別れない"
+        ],
+        "explanation": "W-V044　別れる（わかれる）［一段／自动词］\n辞书形：別れる｜ます形：別れます｜て形：別れて｜た形：別れた｜ない形：別れない\n意思：分别；分手",
+        "source": "handbook/05-Vocabulary.md",
+        "n": 3
+      },
+      {
+        "type": "conjugation",
+        "item_id": "VF-075",
+        "prompt": "「走る（はしる）」（辞书形）→ 写出ない形：",
+        "verb": "走る",
+        "verb_reading": "はしる",
+        "verb_class": "五段",
+        "source_label": "辞书形",
+        "source_form": "走る",
+        "form_label": "ない形",
+        "meaning_zh": "跑",
+        "answer": "走らない",
+        "accepted": [
+          "はしらない",
+          "走らない"
+        ],
+        "explanation": "VF-075　走る（はしる）［五段］\n辞书形：走る｜ます形：走ります｜て形：走って｜た形：走った｜ない形：走らない｜可能形：走れる\n意思：跑",
+        "source": "handbook/02-Verbs.md#V-004",
+        "n": 4
+      },
+      {
+        "type": "conjugation",
+        "item_id": "W-V013",
+        "prompt": "「転ぶ（ころぶ）」（辞书形）→ 写出た形：",
+        "verb": "転ぶ",
+        "verb_reading": "ころぶ",
+        "verb_class": "五段／自动词",
+        "source_label": "辞书形",
+        "source_form": "転ぶ",
+        "form_label": "た形",
+        "meaning_zh": "摔倒",
+        "answer": "転んだ",
+        "accepted": [
+          "ころんだ",
+          "転んだ"
+        ],
+        "explanation": "W-V013　転ぶ（ころぶ）［五段／自动词］\n辞书形：転ぶ｜ます形：転びます｜て形：転んで｜た形：転んだ｜ない形：転ばない\n意思：摔倒",
+        "source": "handbook/05-Vocabulary.md",
+        "n": 5
+      }
+    ],
+    [
+      {
+        "type": "conjugation",
+        "item_id": "W-V091",
+        "prompt": "「乗せて（のせて）」（て形）→ 写出辞书形：",
+        "verb": "乗せる",
+        "verb_reading": "のせる",
+        "verb_class": "一段／他动词",
+        "source_label": "て形",
+        "source_form": "乗せて",
+        "form_label": "辞书形",
+        "meaning_zh": "使……乘坐；搭载；放在……上面",
+        "answer": "乗せる",
+        "accepted": [
+          "のせる",
+          "乗せる"
+        ],
+        "explanation": "W-V091　乗せる（のせる）［一段／他动词］\n辞书形：乗せる｜ます形：乗せます｜て形：乗せて｜た形：乗せた｜ない形：乗せない｜可能形：乗せられる\n意思：使……乘坐；搭载；放在……上面",
+        "source": "handbook/05-Vocabulary.md",
+        "n": 1
+      },
+      {
+        "type": "conjugation",
+        "item_id": "VF-034",
+        "prompt": "「着る（きる）」（辞书形）→ 写出可能形：",
+        "verb": "着る",
+        "verb_reading": "きる",
+        "verb_class": "一段",
+        "source_label": "辞书形",
+        "source_form": "着る",
+        "form_label": "可能形",
+        "meaning_zh": "穿（上衣）",
+        "answer": "着られる",
+        "accepted": [
+          "きられる",
+          "着られる"
+        ],
+        "explanation": "VF-034　着る（きる）［一段］\n辞书形：着る｜ます形：着ます｜て形：着て｜た形：着た｜ない形：着ない｜可能形：着られる\n意思：穿（上衣）",
+        "source": "handbook/02-Verbs.md#V-004",
+        "n": 2
+      },
+      {
+        "type": "conjugation",
+        "item_id": "VF-087",
+        "prompt": "「渡す（わたす）」（辞书形）→ 写出た形：",
+        "verb": "渡す",
+        "verb_reading": "わたす",
+        "verb_class": "五段",
+        "source_label": "辞书形",
+        "source_form": "渡す",
+        "form_label": "た形",
+        "meaning_zh": "交给",
+        "answer": "渡した",
+        "accepted": [
+          "わたした",
+          "渡した"
+        ],
+        "explanation": "VF-087　渡す（わたす）［五段］\n辞书形：渡す｜ます形：渡します｜て形：渡して｜た形：渡した｜ない形：渡さない｜可能形：渡せる\n意思：交给",
+        "source": "handbook/02-Verbs.md#V-004",
+        "n": 3
+      },
+      {
+        "type": "conjugation",
+        "item_id": "W-V078",
+        "prompt": "「残す（のこす）」（辞书形）→ 写出て形：",
+        "verb": "残す",
+        "verb_reading": "のこす",
+        "verb_class": "五段／他动词",
+        "source_label": "辞书形",
+        "source_form": "残す",
+        "form_label": "て形",
+        "meaning_zh": "留下；剩下（没吃完）",
+        "answer": "残して",
+        "accepted": [
+          "のこして",
+          "残して"
+        ],
+        "explanation": "W-V078　残す（のこす）［五段／他动词］\n辞书形：残す｜ます形：残します｜て形：残して｜た形：残した｜ない形：残さない｜可能形：残せる\n意思：留下；剩下（没吃完）",
+        "source": "handbook/05-Vocabulary.md",
+        "n": 4
+      },
+      {
+        "type": "conjugation",
+        "item_id": "W-V070",
+        "prompt": "「降ります（おります）」（ます形）→ 写出ない形：",
+        "verb": "降りる",
+        "verb_reading": "おりる",
+        "verb_class": "一段／自动词",
+        "source_label": "ます形",
+        "source_form": "降ります",
+        "form_label": "ない形",
+        "meaning_zh": "下车；下来；下楼",
+        "answer": "降りない",
+        "accepted": [
+          "おりない",
+          "降りない"
+        ],
+        "explanation": "W-V070　降りる（おりる）［一段／自动词］\n辞书形：降りる｜ます形：降ります｜て形：降りて｜た形：降りた｜ない形：降りない\n意思：下车；下来；下楼",
+        "source": "handbook/05-Vocabulary.md",
+        "n": 5
+      }
+    ]
+  ]
+}
