@@ -295,3 +295,17 @@
 {"date": "2026-12-21", "item_id": "W-V004", "type": "conjugation", "correct": true, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-21T09:08:06.212930+00:00", "issue": "69"}
 {"date": "2026-12-21", "item_id": "W-V080", "type": "fill_blank", "correct": false, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-21T09:08:06.212930+00:00", "issue": "69"}
 {"date": "2026-12-21", "item_id": "VF-085", "type": "conjugation", "correct": false, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-21T09:08:06.212930+00:00", "issue": "69"}
+{"date": "2026-12-27", "item_id": "W-V057", "type": "assembly", "correct": true, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-27T23:31:05.398680+00:00", "issue": "70"}
+{"date": "2026-12-27", "item_id": "W-ADV002", "type": "mcq", "correct": true, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-27T23:31:05.398680+00:00", "issue": "70"}
+{"date": "2026-12-27", "item_id": "VF-012", "type": "conjugation", "correct": true, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-27T23:31:05.398680+00:00", "issue": "70"}
+{"date": "2026-12-27", "item_id": "VF-085", "type": "conjugation", "correct": true, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-27T23:31:05.398680+00:00", "issue": "70"}
+{"date": "2026-12-27", "item_id": "W-V012", "type": "conjugation", "correct": true, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-27T23:31:05.398680+00:00", "issue": "70"}
+{"date": "2026-12-27", "item_id": "W-V033", "type": "conjugation", "correct": true, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-27T23:31:05.398680+00:00", "issue": "70"}
+{"date": "2026-12-27", "item_id": "W-V007", "type": "conjugation", "correct": true, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-27T23:31:05.398680+00:00", "issue": "70"}
+{"date": "2026-12-27", "item_id": "W-N164", "type": "mcq", "correct": true, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-27T23:31:05.398680+00:00", "issue": "70"}
+{"date": "2026-12-27", "item_id": "VF-030", "type": "mcq", "correct": true, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-27T23:31:05.398680+00:00", "issue": "70"}
+{"date": "2026-12-27", "item_id": "W-V028", "type": "fill_blank", "correct": true, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-27T23:31:05.398680+00:00", "issue": "70"}
+{"date": "2026-12-27", "item_id": "W-N088", "type": "assembly", "correct": true, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-27T23:31:05.398680+00:00", "issue": "70"}
+{"date": "2026-12-27", "item_id": "W-I005", "type": "assembly", "correct": true, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-27T23:31:05.398680+00:00", "issue": "70"}
+{"date": "2026-12-27", "item_id": "G-025", "type": "correction", "correct": false, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-27T23:31:05.398680+00:00", "issue": "70"}
+{"date": "2026-12-27", "item_id": "W-I039", "type": "fill_blank", "correct": false, "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-27T23:31:05.398680+00:00", "issue": "70"}
