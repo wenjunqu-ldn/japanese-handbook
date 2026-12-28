@@ -78,3 +78,6 @@
 {"date": "2026-12-21", "item_id": "VF-085", "type": "conjugation", "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-21T09:08:06.212930+00:00", "issue": "69", "given": "分かって", "expected": "分かった", "near": true}
 {"date": "2026-12-27", "item_id": "G-025", "type": "correction", "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-27T23:31:05.398680+00:00", "issue": "70", "given": "みんながたくさん野菜を食べるとほしです", "expected": "考えてほしい", "near": false}
 {"date": "2026-12-27", "item_id": "W-I039", "type": "fill_blank", "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-27T23:31:05.398680+00:00", "issue": "70", "given": "みちかい", "expected": "低い", "near": false}
+{"date": "2026-12-28", "item_id": "W-V080", "type": "fill_blank", "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-28T15:56:39.495460+00:00", "issue": "72", "given": "うた", "expected": "生まれました", "near": false}
+{"date": "2026-12-28", "item_id": "W-V048", "type": "correction", "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-28T15:56:39.495460+00:00", "issue": "72", "given": "ボールをした", "expected": "打てる", "near": false}
+{"date": "2026-12-28", "item_id": "VF-007", "type": "conjugation", "reporter": "wenjunqu-ldn", "recorded_at": "2026-12-28T15:56:39.495460+00:00", "issue": "72", "given": "いた", "expected": "あった", "near": false}
