@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "items": [
     {
       "item_id": "DUO-038",
@@ -184,11 +184,11 @@
     {
       "item_id": "VF-007",
       "correct_count": 1,
-      "wrong_count": 0,
-      "streak": 1,
-      "last_seen": "2026-10-22",
-      "last_wrong": null,
-      "mastery": 0.767
+      "wrong_count": 1,
+      "streak": 0,
+      "last_seen": "2026-12-28",
+      "last_wrong": "2026-12-28",
+      "mastery": 0.5
     },
     {
       "item_id": "VF-008",
@@ -237,12 +237,12 @@
     },
     {
       "item_id": "VF-013",
-      "correct_count": 2,
+      "correct_count": 3,
       "wrong_count": 0,
-      "streak": 2,
-      "last_seen": "2026-12-17",
+      "streak": 3,
+      "last_seen": "2026-12-28",
       "last_wrong": null,
-      "mastery": 0.95
+      "mastery": 1.0
     },
     {
       "item_id": "VF-015",
@@ -597,12 +597,12 @@
     },
     {
       "item_id": "W-ADV024",
-      "correct_count": 1,
+      "correct_count": 2,
       "wrong_count": 0,
-      "streak": 1,
-      "last_seen": "2026-09-03",
+      "streak": 2,
+      "last_seen": "2026-12-28",
       "last_wrong": null,
-      "mastery": 0.767
+      "mastery": 0.95
     },
     {
       "item_id": "W-ADV028",
@@ -621,6 +621,15 @@
       "last_seen": "2026-10-01",
       "last_wrong": "2026-09-05",
       "mastery": 0.8
+    },
+    {
+      "item_id": "W-ADV036",
+      "correct_count": 1,
+      "wrong_count": 0,
+      "streak": 1,
+      "last_seen": "2026-12-28",
+      "last_wrong": null,
+      "mastery": 0.767
     },
     {
       "item_id": "W-CON001",
@@ -696,12 +705,12 @@
     },
     {
       "item_id": "W-I039",
-      "correct_count": 0,
+      "correct_count": 1,
       "wrong_count": 1,
-      "streak": 0,
-      "last_seen": "2026-12-27",
+      "streak": 1,
+      "last_seen": "2026-12-28",
       "last_wrong": "2026-12-27",
-      "mastery": 0.333
+      "mastery": 0.6
     },
     {
       "item_id": "W-N005",
@@ -1029,12 +1038,12 @@
     },
     {
       "item_id": "W-V021",
-      "correct_count": 1,
+      "correct_count": 2,
       "wrong_count": 0,
-      "streak": 1,
-      "last_seen": "2026-08-23",
+      "streak": 2,
+      "last_seen": "2026-12-28",
       "last_wrong": null,
-      "mastery": 0.767
+      "mastery": 0.95
     },
     {
       "item_id": "W-V023",
@@ -1128,12 +1137,12 @@
     },
     {
       "item_id": "W-V043",
-      "correct_count": 3,
+      "correct_count": 4,
       "wrong_count": 5,
-      "streak": 2,
-      "last_seen": "2026-12-21",
+      "streak": 3,
+      "last_seen": "2026-12-28",
       "last_wrong": "2026-12-15",
-      "mastery": 0.6
+      "mastery": 0.755
     },
     {
       "item_id": "W-V044",
@@ -1165,20 +1174,20 @@
     {
       "item_id": "W-V048",
       "correct_count": 2,
-      "wrong_count": 1,
-      "streak": 2,
-      "last_seen": "2026-09-03",
-      "last_wrong": "2026-08-23",
-      "mastery": 0.8
+      "wrong_count": 2,
+      "streak": 0,
+      "last_seen": "2026-12-28",
+      "last_wrong": "2026-12-28",
+      "mastery": 0.5
     },
     {
       "item_id": "W-V050",
-      "correct_count": 2,
+      "correct_count": 3,
       "wrong_count": 0,
-      "streak": 2,
-      "last_seen": "2026-09-12",
+      "streak": 3,
+      "last_seen": "2026-12-28",
       "last_wrong": null,
-      "mastery": 0.95
+      "mastery": 1.0
     },
     {
       "item_id": "W-V051",
@@ -1300,11 +1309,11 @@
     {
       "item_id": "W-V080",
       "correct_count": 0,
-      "wrong_count": 2,
+      "wrong_count": 3,
       "streak": 0,
-      "last_seen": "2026-12-21",
-      "last_wrong": "2026-12-21",
-      "mastery": 0.25
+      "last_seen": "2026-12-28",
+      "last_wrong": "2026-12-28",
+      "mastery": 0.2
     }
   ]
 }
